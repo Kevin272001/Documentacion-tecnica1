@@ -50,8 +50,8 @@ Los catálogos padres son los siguientes:
 | 6    | Tipo de dato       | data_type           |        | null       | true     | Activo |
 | 7    | Tipo operador      | operator_type       |        | null       | true     | Activo |
 | 8    | País               | country             |        | null       | true     | Activo |
-| 9    | Métodos de consumo | consumption_methods      |        | null       | true     | Activo |
-| 10   | Franquicias        | Franchises      |        | null       | true     | Activo |
+| 9    | Métodos de consumo | methods      |        | null       | true     | Activo |
+| 10   | Franquicias        | franchises      |        | null       | true     | Activo |
 
 ### 1.1 Lista de catálogos hijos
 
