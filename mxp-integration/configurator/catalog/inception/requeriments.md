@@ -49,6 +49,8 @@ Los catálogos padres son los siguientes:
 | 5    | Tipo proceso       | process_type        |        | null       | true     | Activo |
 | 6    | Tipo de dato       | data_type           |        | null       | true     | Activo |
 | 7    | Tipo operador      | operator_type       |        | null       | true     | Activo |
+| 8    | País               | operator_type       |        | null       | true     | Activo |
+| 7    | Métodos de consumo | operator_type       |        | null       | true     | Activo |
 
 ### 1.1 Lista de catálogos hijos
 
@@ -115,41 +117,43 @@ Los catálogos hijos ayudan a organizar la información de manera jerárquica al
 | 37   | boolean | boolean |        | 6          | false    | Activo |
 | 38   | object  | object  |        | 6          | false    | Activo |
 | 39   | array   | array   |        | 6          | false    | Activo |
+| 40   | timestamp | timestamp    |        | 6          | false    | Activo |
+| 41   | uuid    | uuid    |        | 6          | false    | Activo |
 
 **7. Tipo operador**: Este catálogo define los diferentes tipos de operadores que se pueden utilizar en la lógica de la aplicación. Ayuda en la configuración de filtros al momento de configurar los procesos ETLP.
 
 | code | nombre    | value     | detail | fatherCode | isFather | status |
 | ---- | --------- | --------- | ------ | ---------- | -------- | ------ |
-| 40   | EQUAL     | equal     |        | 7          | false    | Activo |
-| 41   | CONTAIN   | contain   |        | 7          | false    | Activo |
-| 42   | NOT EQUAL | not_equal |        | 7          | false    | Activo |
-| 43   | LESS      | less      |        | 7          | false    | Activo |
-| 44   | IS NULL   | is_null   |        | 7          | false    | Activo |
-| 45   | NOT NULL  | not_null  |        | 7          | false    | Activo |
-| 46   | EXISTS    | exist     |        | 7          | false    | Activo |
+| 42   | EQUAL     | equal     |        | 7          | false    | Activo |
+| 43   | CONTAIN   | contain   |        | 7          | false    | Activo |
+| 44   | NOT EQUAL | not_equal |        | 7          | false    | Activo |
+| 46   | LESS      | less      |        | 7          | false    | Activo |
+| 47   | IS NULL   | is_null   |        | 7          | false    | Activo |
+| 48   | NOT NULL  | not_null  |        | 7          | false    | Activo |
+| 49   | EXISTS    | exist     |        | 7          | false    | Activo |
 
 **8. País**: Este catálogo contiene los países en los que se puede realizar las integraciones.
 
 | code | nombre    | value     | detail | fatherCode | isFather | status |
 | ---- | --------- | --------- | ------ | ---------- | -------- | ------ |
-| 47   | Ecuador   | ECU       |        | 8          | -        | Activo |
-| 48   | Colombia  | COL       |        | 8          | -        | Activo |
-| 49   | Chile     | CHI       |        | 8          | -        | Activo |
-| 50   | Venezuela | VEN       |        | 8          | -        | Activo |
-| 51   | Argentina | ARG       |        | 8          | -        | Activo |
-| 52   | Bolivia   | BOL       |        | 8          | -        | Activo |
-| 53   | Brasil    | BRA       |        | 8          | -        | Activo |
-| 54   | Perú      | PER       |        | 8          | -        | Activo |
-| 55   | Uruguay   | URY       |        | 8          | -        | Activo |
+| 50   | Ecuador   | ECU       |        | 8          | false    | Activo |
+| 51   | Colombia  | COL       |        | 8          | false    | Activo |
+| 52   | Chile     | CHI       |        | 8          | false    | Activo |
+| 53   | Venezuela | VEN       |        | 8          | false    | Activo |
+| 54   | Argentina | ARG       |        | 8          | false    | Activo |
+| 55   | Bolivia   | BOL       |        | 8          | false    | Activo |
+| 56   | Brasil    | BRA       |        | 8          | false    | Activo |
+| 57   | Perú      | PER       |        | 8          | false    | Activo |
+| 58   | Uruguay   | URY       |        | 8          | false    | Activo |
 
 **Métodos de consumo**: Este catálogo contiene los diferentes métodos de consumo que se pueden utilizar para realizar las integraciones.
 
 | code | nombre    | value     | detail | fatherCode | isFather | status |
 | ---- | --------- | --------- | ------ | ---------- | -------- | ------ |
-| 56   | POST      | post      |        | 9          | -        | Activo |
-| 57   | UPDATE    | update    |        | 9          | -        | Activo |
-| 58   | DELETE    | delete    |        | 9          | -        | Activo |
-| 59   | GET       | get       |        | 9          | -        | Activo |
+| 59   | POST      | post      |        | 9          | false    | Activo |
+| 60   | UPDATE    | update    |        | 9          | false    | Activo |
+| 61   | DELETE    | delete    |        | 9          | false    | Activo |
+| 62   | GET       | get       |        | 9          | false    | Activo |
 
 
 ## 3. Riesgos
