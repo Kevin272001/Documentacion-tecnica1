@@ -146,7 +146,7 @@ Los catálogos hijos ayudan a organizar la información de manera jerárquica al
 | 58   | Perú      | PER       |        | 8          | false    | Activo |
 | 59   | Uruguay   | URY       |        | 8          | false    | Activo |
 
-**Métodos de consumo**: Este catálogo contiene los diferentes métodos de consumo que se pueden utilizar para realizar las integraciones.
+**9. Métodos de consumo**: Este catálogo contiene los diferentes métodos de consumo que se pueden utilizar para realizar las integraciones.
 
 | code | nombre    | value     | detail | fatherCode | isFather | status |
 | ---- | --------- | --------- | ------ | ---------- | -------- | ------ |
@@ -154,6 +154,38 @@ Los catálogos hijos ayudan a organizar la información de manera jerárquica al
 | 61   | UPDATE    | update    |        | 9          | false    | Activo |
 | 62   | DELETE    | delete    |        | 9          | false    | Activo |
 | 63   | GET       | get       |        | 9          | false    | Activo |
+
+**10. Franquicias**: Este es el listado de las franquicias de Ecuador.
+
+| code | nombre    | value     | detail | fatherCode | isFather | status |
+| ---- | --------- | --------- | ------ | ---------- | -------- | ------ |
+| 64   | AMERICAN DELI FULL | 1      |        | 10          | false    | Activo |
+| 65   | AMERICAN DELI PATIOS    | 2    |        | 10          | false    | Activo |
+| 66   | BASKIN ROBBINS    | 3    |        | 10          | false    | Activo |
+| 67   | CAFÉ DUPORT       | 4       |        | 10          | false    | Activo |
+| 68   | CAJUN       | 5       |        | 10          | false    | Activo |
+| 69   | EMBUSTER    |  7     |        | 10         | false    | Activo |
+| 70   | EL ESPAÑOL    | 8       |        | 10          | false    | Activo |
+| 71   | GUS    | 9       |        | 10          | false    | Activo |
+| 72   | HKENTUKY FRIEND CHICKEN    | 10       |        | 10          | false    | Activo |
+| 73   | HELADERÍAS KFC    | 11      |        | 10          | false    | Activo |
+| 74   | JUAN VALDEZ    | 12      |        | 10          | false    | Activo |
+| 75   | MENESTRAS DEL NEGRO    | 14      |        | 10          | false    | Activo |
+| 76   | TROPI BURGER    | 16      |        | 10          | false    | Activo |
+| 77   | ARRECIFE  | 18      |        | 10          | false    | Activo |
+| 78   | IL CAPPO    | 22      |        | 10          | false    | Activo |
+| 79   | CAFÉ ASTORIA    | 23      |        | 10          | false    | Activo |
+| 80   | CASA RES     | 25      |        | 10          | false    | Activo |
+| 81   | MENESTRAS DEL NEGRO YACHAY    | 26      |        |  10          | false    | Activo |
+| 82   | LA ESPAÑOLA YACHAY    | 27      | 10          | false    | Activo |
+| 83   | DOLCE INCONTRO    | 28      |        | 10          | false    | Activo |
+| 84   | IL CAPPO N    | 34      |        |  10          | false    | Activo |
+| 85   | FEDERER    | 35      |        | 10          | false    | Activo |
+| 86   | BASKIN ROBBINS 1    | 36      |        | 10          | false    | Activo |
+| 87   | CINNABON    | 37      | 10          | false    | Activo |
+| 88   | NOVOENVENTO    | 38      |        | 10          | false    | Activo |
+
+
 
 
 ## 3. Riesgos
