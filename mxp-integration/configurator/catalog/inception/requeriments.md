@@ -167,7 +167,7 @@ Los catálogos hijos ayudan a organizar la información de manera jerárquica al
 | 69   | EMBUSTER    |  7     |        | 10         | false    | Activo |
 | 70   | EL ESPAÑOL    | 8       |        | 10          | false    | Activo |
 | 71   | GUS    | 9       |        | 10          | false    | Activo |
-| 72   | HKENTUKY FRIEND CHICKEN    | 10       |        | 10          | false    | Activo |
+| 72   | KENTUKY FRIEND CHICKEN    | 10       |        | 10          | false    | Activo |
 | 73   | HELADERÍAS KFC    | 11      |        | 10          | false    | Activo |
 | 74   | JUAN VALDEZ    | 12      |        | 10          | false    | Activo |
 | 75   | MENESTRAS DEL NEGRO    | 14      |        | 10          | false    | Activo |
