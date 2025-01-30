@@ -128,6 +128,30 @@ Los catálogos hijos ayudan a organizar la información de manera jerárquica al
 | 45   | NOT NULL  | not_null  |        | 7          | false    | Activo |
 | 46   | EXISTS    | exist     |        | 7          | false    | Activo |
 
+**8. País**: Este catálogo contiene los países en los que se puede realizar las integraciones.
+
+| code | nombre    | value     | detail | fatherCode | isFather | status |
+| ---- | --------- | --------- | ------ | ---------- | -------- | ------ |
+| 47   | Ecuador   | ECU       |        | 8          | -        | Activo |
+| 48   | Colombia  | COL       |        | 8          | -        | Activo |
+| 49   | Chile     | CHI       |        | 8          | -        | Activo |
+| 50   | Venezuela | VEN       |        | 8          | -        | Activo |
+| 51   | Argentina | ARG       |        | 8          | -        | Activo |
+| 52   | Bolivia   | BOL       |        | 8          | -        | Activo |
+| 53   | Brasil    | BRA       |        | 8          | -        | Activo |
+| 54   | Perú      | PER       |        | 8          | -        | Activo |
+| 55   | Uruguay   | URY       |        | 8          | -        | Activo |
+
+**Métodos de consumo**: Este catálogo contiene los diferentes métodos de consumo que se pueden utilizar para realizar las integraciones.
+
+| code | nombre    | value     | detail | fatherCode | isFather | status |
+| ---- | --------- | --------- | ------ | ---------- | -------- | ------ |
+| 56   | POST      | post      |        | 9          | -        | Activo |
+| 57   | UPDATE    | update    |        | 9          | -        | Activo |
+| 58   | DELETE    | delete    |        | 9          | -        | Activo |
+| 59   | GET       | get       |        | 9          | -        | Activo |
+
+
 ## 3. Riesgos
 
 - Si no se han creado el registro de prefijo y el registro de catálogo como hijo del prefijo, no será posible agregar nuevos registros a la colección de catálogos.
