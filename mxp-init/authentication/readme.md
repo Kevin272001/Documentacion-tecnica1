@@ -68,4 +68,4 @@ curl --location 'https://770f9b7c-4111-4a6b-9ace-447c99efdd8f.mock.pstmn.io/logi
 }
 ```
 
-El token que se generarñá solo funcionará en un lapso de 24 horas, y tendra que volver a seguir el proceso de login para obtener un nuevo token.
+El token que se generará solo funcionará en un lapso de 24 horas, y tendra que volver a seguir el proceso de login para obtener un nuevo token.
