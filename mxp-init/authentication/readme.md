@@ -1,3 +1,8 @@
+## CONSUMO DE LOS EDPOINTS
+
+Para poder realizar el cosumo de los endpoint, en init necesitara un token el cuál tendrá que generarlo con el siguiente proceso.
+
+
 # POST
 # REGISTER 
 
@@ -68,4 +73,4 @@ curl --location 'https://770f9b7c-4111-4a6b-9ace-447c99efdd8f.mock.pstmn.io/logi
 }
 ```
 
-El token que se generará solo funcionará en un lapso de 24 horas, y tendra que volver a seguir el proceso de login para obtener un nuevo token.
+El token que se genere solo funcionará por un lapso de 24 horas, y tendra que volver a seguir el proceso de login para obtener un nuevo token.
