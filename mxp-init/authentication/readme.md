@@ -8,9 +8,13 @@ Primero tendrá que registrarse con el siguiente comando, el cuál se lo muestra
 
 # 1. REGISTER 
 
+El siguiente url será el que deberá utilizar para poder realizar el registro:
+
+```jsx title= Curl location
 https://770f9b7c-4111-4a6b-9ace-447c99efdd8f.mock.pstmn.io/register
 
-
+```
+Para poder registarse , tendrá que enviar un json con los siguientes datos:
 
 ```jsx title= Body
 {
@@ -20,7 +24,7 @@ https://770f9b7c-4111-4a6b-9ace-447c99efdd8f.mock.pstmn.io/register
     "confirm_password": "Maker*4033"
 }
 ```
-
+Como respuesta obtendrá el siguiente json:
 
 ```jsx title= Example request
 curl --location 'https://770f9b7c-4111-4a6b-9ace-447c99efdd8f.mock.pstmn.io/register' \
@@ -31,6 +35,7 @@ curl --location 'https://770f9b7c-4111-4a6b-9ace-447c99efdd8f.mock.pstmn.io/regi
     "confirm_password": "Maker*4033"
 }'
 ```
+Al finalizar el registro observará su username y email.
 
 ```jsx title= Example response 
 {
@@ -45,7 +50,14 @@ Las credenciales para loguearse serán el email y el password.
 
 # Login 
 
+El siguiente url será el que deberá utilizar para poder realizar el login:
+
+```jsx title= Body raw json
+
 https://770f9b7c-4111-4a6b-9ace-447c99efdd8f.mock.pstmn.io/login
+```
+
+Para loguearse , tendrá que enviar un json con los siguientes datos:
 
 ```jsx title= Body raw json
 
@@ -54,7 +66,6 @@ https://770f9b7c-4111-4a6b-9ace-447c99efdd8f.mock.pstmn.io/login
     "password": "Maker*4033"
 }
 ```
-
 
 ```jsx title= Example request
 
@@ -65,6 +76,7 @@ curl --location 'https://770f9b7c-4111-4a6b-9ace-447c99efdd8f.mock.pstmn.io/logi
     "password": "SecurePass123!"
 }'
 ```
+Una vez que se haya registrado, deberá obtener un token el cuál tendrá que utilizar para consumir los edpoints.
 
 ```jsx title= Example response 
 
