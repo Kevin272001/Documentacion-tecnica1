@@ -2,9 +2,11 @@
 
 Para poder realizar el cosumo de los endpoint, en init necesitara un token el cuál tendrá que generarlo con el siguiente proceso.
 
+Primero tendrá que registrarse con el siguiente comando, el cuál se lo muestra a continuación:
 
 # POST
-# REGISTER 
+
+# 1. REGISTER 
 
 https://770f9b7c-4111-4a6b-9ace-447c99efdd8f.mock.pstmn.io/register
 
@@ -39,6 +41,7 @@ curl --location 'https://770f9b7c-4111-4a6b-9ace-447c99efdd8f.mock.pstmn.io/regi
   "msg": "Ok"
 }
 ```
+Las credenciales para loguearse serán el email y el password.
 
 # Login 
 
