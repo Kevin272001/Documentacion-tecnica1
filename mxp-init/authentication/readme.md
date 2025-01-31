@@ -12,7 +12,6 @@ El siguiente url será el que deberá utilizar para poder realizar el registro:
 
 ```jsx title= Curl location
 https://770f9b7c-4111-4a6b-9ace-447c99efdd8f.mock.pstmn.io/register
-
 ```
 Para poder registarse , tendrá que enviar un json con los siguientes datos:
 
@@ -53,7 +52,6 @@ Las credenciales para loguearse serán el email y el password.
 El siguiente url será el que deberá utilizar para poder realizar el login:
 
 ```jsx title= Body raw json
-
 https://770f9b7c-4111-4a6b-9ace-447c99efdd8f.mock.pstmn.io/login
 ```
 
