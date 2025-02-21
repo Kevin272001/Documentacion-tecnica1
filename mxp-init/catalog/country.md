@@ -2,7 +2,7 @@
 
 ## Descripción
 
-En el catálogo de países se estandarizan las abreviaturas que se utilizarán a lo largo del proyecto para referirse a un determindo país.
+En el catálogo de países se estandarizan las abreviaturas que se utilizarán a lo largo del proyecto para referirse a un determinado país.
 
 ### Abreviatura de países
 

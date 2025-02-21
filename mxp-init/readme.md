@@ -2,17 +2,11 @@
 
 ## 1. Introducción
 
-El presente documento tiene como objetivo especificar la documentación generada en cada una de las fases de la metodología RUP (Rational Unified Process) aplicadas durante el desarrollo de MXP INT
+El presente documento tiene como objetivo especificar la documentación generada durante el desarrollo del proyecto MXP INIT
 
 ## 2. Contenido
 
-### 1. Inicio
+- [Catálogos](catalog/country.md)
+- [Homologación](homologation/readme.md)
+- [Autenticación](authentication/readme.md)
 
-- [Requerimientos](inception/requirements.md)
-
-
-### 2. Elaboración
-
-### 3. Construcción
-
-### 4. Transición

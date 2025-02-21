@@ -14,7 +14,7 @@ La homologación de datos tiene como objetivo unificar y vincular los registros 
 
 ### Reglas de homologación
 
-- Se debe enviar los siguientes 4 parametros de forma obligatoria:
+- Se debe enviar los siguientes 4 parámetros de forma obligatoria:
 
   1. La abreviatura del país
   2. El id de la cadena
