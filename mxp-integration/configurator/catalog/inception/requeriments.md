@@ -12,27 +12,26 @@ Generar una lista de catálogos recursivos que se utilizarán en toda la aplicac
 
 ### 1.1 Alcance
 
-- Generar las API REST correspondientes que me permitan administrar los catálogos
+El módulo de catálogo proporcionará una interfaz de usuario para la gestión de registros de catálogos. Permitirá a los usuarios realizar operaciones clave, como la creación, edición, búsqueda, activación e inactivación de registros. Además, incluirá las API REST necesarias para la administración y manipulación de los catálogos.
 
 ## 1. Requerimientos funcionales
 
 1. El catálogo debe ser recursivo, para que pueda organizar y relacionar jerárquicamente los elementos de los catálogos.
-1. Debe haber validación para evitar catálogos repetidos.
-1. Si el catálogo tiene elementos hijos, debo recibir una advertencia y opciones para reasignar esos elementos a otro catálogo padre.
+1. Debe haber validación para evitar catálogos repetidos por código y nombre.
+1. Si un catálogo padre contiene elementos hijos asociados, no se permitirá la inactivación del registro para garantizar la integridad de la estructura jerárquica.
 1. El campo fatherCode, cuando el registro es padre deberá estar en null.
 1. El campo fatherCode, cuando el registro es hijo deberá tener el código del padre.
 1. Para obtener la lista de catálogos se deberá realizar mediante el código del padre.
-
 1. Los campos que deben poseer la colección de catálogo es :
 
-- **id**: Campo de texto tipo UUID
-- **code**: Campo tipo número, obligatorio que debe ser enviado.
-- **name**: Campo de texto alfanumérico con un máximo de 150 caracteres.
-- **value**: Campo de texto alfanumérico con un máximo de 150 caracteres.
-- **detail**: Campo de texto alfanumérico con un máximo de 300 caracteres
-- **fatherCode**: Campo tipo numérico. Cuando el registro padre deberá estar en null, si el registro es hijo será asignado el código del padre.
-- **isFather**: Campo de tipo booleano que indica si el registro es un padre. Será true si es un registro padre, y false si es un registro hijo.
-- **statusId**: Campo donde se verá reflejado el id del estado por default el registró se deberá crear con el estado activo.
+   - **id**: Campo de texto tipo UUID
+   - **code**: Campo tipo número, obligatorio que debe ser ingresado por el usuario.
+   - **name**: Campo de texto alfanumérico con un máximo de 150 caracteres.
+   - **value**: Campo de texto alfanumérico con un máximo de 150 caracteres.
+   - **detail**: Campo de texto alfanumérico con un máximo de 300 caracteres.
+   - **fatherCode**: Campo tipo numérico. Cuando el registro padre deberá estar en null, si el registro es hijo será asignado el código del padre.
+   - **isFather**: Campo de tipo booleano que indica si el registro es un padre. Será true si es un registro padre, y false si es un registro hijo.
+   - **statusId**: Campo donde se verá reflejado el id del estado por default el registró se deberá crear con el estado activo.
 
 ### 1.1 Lista de catálogos padres
 
@@ -40,18 +39,20 @@ Los registros padre facilitan el filtrado en catálogos recursivos al permitir l
 
 Los catálogos padres son los siguientes:
 
-| code | nombre             | value               | detail | fatherCode | isFather | status |
-| ---- | ------------------ | ------------------- | ------ | ---------- | -------- | ------ |
-| 1    | Prefijo            | prefix              |        | null       | true     | Activo |
-| 2    | Tipo servidor      | server_type         |        | null       | true     | Activo |
-| 3    | Tipo adaptador     | adapter_type        |        | null       | true     | Activo |
-| 4    | Tipo autenticación | authentication type |        | null       | true     | Activo |
-| 5    | Tipo proceso       | process_type        |        | null       | true     | Activo |
-| 6    | Tipo de dato       | data_type           |        | null       | true     | Activo |
-| 7    | Tipo operador      | operator_type       |        | null       | true     | Activo |
-| 8    | País               | country             |        | null       | true     | Activo |
-| 9    | Métodos de consumo | methods      |        | null       | true     | Activo |
-| 10   | Franquicias        | franchises      |        | null       | true     | Activo |
+| code | nombre                     | value               | detail | fatherCode | isFather | status |
+| ---- | -------------------------- | ------------------- | ------ | ---------- | -------- | ------ |
+| 1    | Prefijo                    | prefix              |        | null       | true     | Activo |
+| 2    | Tipo servidor              | server_type         |        | null       | true     | Activo |
+| 3    | Tipo adaptador             | adapter_type        |        | null       | true     | Activo |
+| 4    | Tipo autenticación         | authentication type |        | null       | true     | Activo |
+| 5    | Tipo proceso               | process_type        |        | null       | true     | Activo |
+| 6    | Tipo de dato               | data_type           |        | null       | true     | Activo |
+| 7    | Tipo operador              | operator_type       |        | null       | true     | Activo |
+| 8    | País                       | country             |        | null       | true     | Activo |
+| 9    | Métodos de consumo         | methods             |        | null       | true     | Activo |
+| 10   | Franquicias                | franchises          |        | null       | true     | Activo |
+| 11   | Listas de transformaciones | list_transform      |        | null       | true     | Activo |
+| 12   | Lista de Integradores      | list_integrator     |        | null       | true     | Activo |
 
 ### 1.1 Lista de catálogos hijos
 
@@ -61,132 +62,179 @@ Los catálogos hijos ayudan a organizar la información de manera jerárquica al
 
 | code | nombre          | value | detail | fatherCode | isFather | status |
 | ---- | --------------- | ----- | ------ | ---------- | -------- | ------ |
-| 11   | Extract         | E     |        | 1          | false    | Activo |
-| 12   | Transform       | T     |        | 1          | false    | Activo |
-| 13   | Load            | L     |        | 1          | false    | Activo |
-| 14   | Server          | S     |        | 1          | false    | Activo |
-| 15   | Adapter         | A     |        | 1          | false    | Activo |
-| 16   | Repository      | R     |        | 1          | false    | Activo |
-| 17   | Connection      | C     |        | 1          | false    | Activo |
-| 18   | Process         | p     |        | 1          | false    | Activo |
-| 19   | Entity          | N     |        | 1          | false    | Activo |
-| 20   | Property        | Y     |        | 1          | false    | Activo |
-| 21   | Catalog         | G     |        | 1          | false    | Activo |
-| 22   | Integrations    | I     |        | 1          | false    | Activo |
-| 23   | Synchronyzation | Z     |        | 1          | false    | Activo |
+| #    | Extract         | E     |        | 1          | false    | Activo |
+| #    | Transform       | T     |        | 1          | false    | Activo |
+| #    | Load            | L     |        | 1          | false    | Activo |
+| #    | Server          | S     |        | 1          | false    | Activo |
+| #    | Adapter         | A     |        | 1          | false    | Activo |
+| #    | Repository      | R     |        | 1          | false    | Activo |
+| #    | Connection      | C     |        | 1          | false    | Activo |
+| #    | Process         | p     |        | 1          | false    | Activo |
+| #    | Entity          | N     |        | 1          | false    | Activo |
+| #    | Property        | Y     |        | 1          | false    | Activo |
+| #    | Catalog         | G     |        | 1          | false    | Activo |
+| #    | Integrations    | I     |        | 1          | false    | Activo |
+| #    | Synchronyzation | Z     |        | 1          | false    | Activo |
 
 **2. Tipo servidor:** Lista de servidores que se utilizará la pantalla de creación y edición de servidores.
 
 | code | nombre  | value   | detail | fatherCode | isFather | status |
 | ---- | ------- | ------- | ------ | ---------- | -------- | ------ |
-| 24   | Windows | windows |        | 2          | false    | Activo |
-| 25   | Linux   | linux   |        | 2          | false    | Activo |
+| #    | Windows | windows |        | 2          | false    | Activo |
+| #    | Linux   | linux   |        | 2          | false    | Activo |
 
 **3.Tipo adaptador**: Este catálogo define los tipos de adaptadores o fuente de datos que puede existir, los mismo que pueden ser:
 
 | code | nombre        | value    | detail | fatherCode | isFather | status |
 | ---- | ------------- | -------- | ------ | ---------- | -------- | ------ |
-| 26   | Base de datos | database |        | 3          | false    | Activo |
-| 27   | API           | API      |        | 3          | false    | Activo |
+| #    | Base de datos | database |        | 3          | false    | Activo |
+| #    | API           | API      |        | 3          | false    | Activo |
 
 **4. Tipo autenticación:** Este catálogo clasifica los diferentes métodos de autenticación que pueden utilizar para autenticar a una base de datos o a una API Rest.
 
 | code | nombre               | value         | detail | fatherCode | isFather | status |
 | ---- | -------------------- | ------------- | ------ | ---------- | -------- | ------ |
-| 28   | Usuario y contraseña | password_user |        | 4          | false    | Activo |
-| 29   | Dos factores (1FA)   | two_factors   |        | 4          | false    | Activo |
+| #    | Usuario y contraseña | password_user |        | 4          | false    | Activo |
+| #    | Dos factores (1FA)   | two_factors   |        | 4          | false    | Activo |
 
 **5. Tipo proceso**: Este catálogo describe los diferentes tipos de procesos ETLP que se pueden gestionar en la aplicación .
 
 | code | nombre         | value     | detail | fatherCode | isFather | status |
 | ---- | -------------- | --------- | ------ | ---------- | -------- | ------ |
-| 30   | Extracción     | extract   |        | 5          | false    | Activo |
-| 31   | Transformación | transform |        | 5          | false    | Activo |
-| 32   | Carga          | load      |        | 5          | false    | Activo |
-| 33   | Publicación    | public    |        | 5          | false    | Activo |
+| #    | Extracción     | extract   |        | 5          | false    | Activo |
+| #    | Transformación | transform |        | 5          | false    | Activo |
+| #    | Carga          | load      |        | 5          | false    | Activo |
+| #    | Publicación    | public    |        | 5          | false    | Activo |
 
 **6. Tipo dato**: Este catálogo contiene los tipos de datos que se pueden manejar en la aplicación. Facilita la definición y gestión de las estructuras de datos.
 
-| code | nombre  | value   | detail | fatherCode | isFather | status |
-| ---- | ------- | ------- | ------ | ---------- | -------- | ------ |
-| 34   | int     | int     |        | 6          | false    | Activo |
-| 35   | string  | string  |        | 6          | false    | Activo |
-| 36   | number  | number  |        | 6          | false    | Activo |
-| 37  | float   | float   |        | 6          | false    | Activo |
-| 38   | double  | double  |        | 6          | false    | Activo |
-| 39   | decimal | decimal |        | 6          | false    | Activo |
-| 40   | boolean | boolean |        | 6          | false    | Activo |
-| 41   | object  | object  |        | 6          | false    | Activo |
-| 42   | array   | array   |        | 6          | false    | Activo |
-| 43   | timestamp | timestamp    |        | 6          | false    | Activo |
-| 44   | uuid    | uuid    |        | 6          | false    | Activo |
+| code | nombre    | value     | detail | fatherCode | isFather | status |
+| ---- | --------- | --------- | ------ | ---------- | -------- | ------ |
+| #    | int       | int       |        | 6          | false    | Activo |
+| #    | string    | string    |        | 6          | false    | Activo |
+| #    | number    | number    |        | 6          | false    | Activo |
+| #    | float     | float     |        | 6          | false    | Activo |
+| #    | double    | double    |        | 6          | false    | Activo |
+| #    | decimal   | decimal   |        | 6          | false    | Activo |
+| #    | boolean   | boolean   |        | 6          | false    | Activo |
+| #    | object    | object    |        | 6          | false    | Activo |
+| #    | array     | array     |        | 6          | false    | Activo |
+| #    | timestamp | timestamp |        | 6          | false    | Activo |
+| #    | uuid      | uuid      |        | 6          | false    | Activo |
 
 **7. Tipo operador**: Este catálogo define los diferentes tipos de operadores que se pueden utilizar en la lógica de la aplicación. Ayuda en la configuración de filtros al momento de configurar los procesos ETLP.
 
 | code | nombre    | value     | detail | fatherCode | isFather | status |
 | ---- | --------- | --------- | ------ | ---------- | -------- | ------ |
-| 45   | EQUAL     | equal     |        | 7          | false    | Activo |
-| 46   | CONTAIN   | contain   |        | 7          | false    | Activo |
-| 47   | NOT EQUAL | not_equal |        | 7          | false    | Activo |
-| 48  | LESS      | less      |        | 7          | false    | Activo |
-| 48   | IS NULL   | is_null   |        | 7          | false    | Activo |
-| 50   | NOT NULL  | not_null  |        | 7          | false    | Activo |
-| 51   | EXISTS    | exist     |        | 7          | false    | Activo |
+| #    | EQUAL     | equal     |        | 7          | false    | Activo |
+| #    | CONTAIN   | contain   |        | 7          | false    | Activo |
+| #    | NOT EQUAL | not_equal |        | 7          | false    | Activo |
+| #    | LESS      | less      |        | 7          | false    | Activo |
+| #    | IS NULL   | is_null   |        | 7          | false    | Activo |
+| #    | NOT NULL  | not_null  |        | 7          | false    | Activo |
+| #    | EXISTS    | exist     |        | 7          | false    | Activo |
 
 **8. País**: Este catálogo contiene los países en los que se puede realizar las integraciones.
 
-| code | nombre    | value     | detail | fatherCode | isFather | status |
-| ---- | --------- | --------- | ------ | ---------- | -------- | ------ |
-| 52   | Ecuador   | ECU       |        | 8          | false    | Activo |
-| 53   | Colombia  | COL       |        | 8          | false    | Activo |
-| 54   | Chile     | CHI       |        | 8          | false    | Activo |
-| 55   | Venezuela | VEN       |        | 8          | false    | Activo |
-| 56   | Argentina | ARG       |        | 8          | false    | Activo |
-| 57   | Bolivia   | BOL       |        | 8          | false    | Activo |
-| 58   | Brasil    | BRA       |        | 8          | false    | Activo |
-| 59   | Perú      | PER       |        | 8          | false    | Activo |
-| 60   | Uruguay   | URY       |        | 8          | false    | Activo |
+| code | nombre    | value | detail | fatherCode | isFather | status |
+| ---- | --------- | ----- | ------ | ---------- | -------- | ------ |
+| #    | Ecuador   | ECU   |        | 8          | false    | Activo |
+| #    | Colombia  | COL   |        | 8          | false    | Activo |
+| #    | Chile     | CHI   |        | 8          | false    | Activo |
+| #    | Venezuela | VEN   |        | 8          | false    | Activo |
+| #    | Argentina | ARG   |        | 8          | false    | Activo |
+| #    | Bolivia   | BOL   |        | 8          | false    | Activo |
+| #    | Brasil    | BRA   |        | 8          | false    | Activo |
+| #    | Perú      | PER   |        | 8          | false    | Activo |
+| #    | Uruguay   | URY   |        | 8          | false    | Activo |
 
 **9. Métodos de consumo**: Este catálogo contiene los diferentes métodos de consumo que se pueden utilizar para realizar las integraciones.
 
-| code | nombre    | value     | detail | fatherCode | isFather | status |
-| ---- | --------- | --------- | ------ | ---------- | -------- | ------ |
-| 61   | POST      | post      |        | 9          | false    | Activo |
-| 62   | UPDATE    | update    |        | 9          | false    | Activo |
-| 63   | DELETE    | delete    |        | 9          | false    | Activo |
-| 64   | GET       | get       |        | 9          | false    | Activo |
+| code | nombre | value  | detail | fatherCode | isFather | status |
+| ---- | ------ | ------ | ------ | ---------- | -------- | ------ |
+| #    | POST   | post   |        | 9          | false    | Activo |
+| #    | UPDATE | update |        | 9          | false    | Activo |
+| #    | DELETE | delete |        | 9          | false    | Activo |
+| #    | GET    | get    |        | 9          | false    | Activo |
 
 **10. Franquicias**: Este es el listado de las franquicias de Ecuador.
 
-| code | nombre    | value     | detail | fatherCode | isFather | status |
-| ---- | --------- | --------- | ------ | ---------- | -------- | ------ |
-| 65   | AMERICAN DELI FULL    | 1      |        | 10          | false    | Activo |
-| 66   | AMERICAN DELI PATIOS  | 2      |        | 10          | false    | Activo |
-| 67   | BASKIN ROBBINS        | 3      |        | 10          | false    | Activo |
-| 68   | CAFÉ DUPORT           | 4      |        | 10          | false    | Activo |
-| 69   | CAJUN                 | 5      |        | 10          | false    | Activo |
-| 70   | EMBUSTER              |  7     |        | 10          | false    | Activo |
-| 71   | EL ESPAÑOL            | 8      |        | 10          | false    | Activo |
-| 72   | GUS                   | 9      |        | 10          | false    | Activo |
-| 73   | KENTUKY FRIEND CHICKEN | 10    |        | 10          | false    | Activo |
-| 74   | HELADERÍAS KFC        | 11     |        | 10          | false    | Activo |
-| 75   | JUAN VALDEZ           | 12     |        | 10          | false    | Activo |
-| 76   | MENESTRAS DEL NEGRO   | 14     |        | 10          | false    | Activo |
-| 77   | TROPI BURGER          | 16     |        | 10          | false    | Activo |
-| 78   | ARRECIFE              | 18     |        | 10          | false    | Activo |
-| 79   | IL CAPPO              | 22     |        | 10          | false    | Activo |
-| 80   | CAFÉ ASTORIA          | 23     |        | 10          | false    | Activo |
-| 81   | CASA RES              | 25     |        | 10          | false    | Activo |
-| 82   | MENESTRAS DEL NEGRO YACHAY     | 26     |        |  10           |false   | Activo |
-| 83   | LA ESPAÑOLA YACHAY    | 38     |        | 10          | false    | Activo |
-| 84   | DOLCE INCONTRO        | 28     |        | 10          | false    | Activo |
-| 85   | IL CAPPO N            | 34     |        |  10         | false    | Activo |
-| 86   | FEDERER               | 35     |        | 10          | false    | Activo |
-| 87   | BASKIN ROBBINS 1      | 36     |        | 10          | false    | Activo |
-| 88   | CINNABON              | 37     |        | 10          | false    | Activo |
-| 89   | NOVOENVENTO           | 38     |        | 10          | false    | Activo |
+| code | nombre                     | value | detail | fatherCode | isFather | status |
+| ---- | -------------------------- | ----- | ------ | ---------- | -------- | ------ |
+| #    | AMERICAN DELI FULL         | 1     |        | 10         | false    | Activo |
+| #    | AMERICAN DELI PATIOS       | 2     |        | 10         | false    | Activo |
+| #    | BASKIN ROBBINS             | 3     |        | 10         | false    | Activo |
+| #    | CAFÉ DUPORT                | 4     |        | 10         | false    | Activo |
+| #    | CAJUN                      | 5     |        | 10         | false    | Activo |
+| #    | EMBUSTER                   | 7     |        | 10         | false    | Activo |
+| #    | EL ESPAÑOL                 | 8     |        | 10         | false    | Activo |
+| #    | GUS                        | 9     |        | 10         | false    | Activo |
+| #    | KENTUKY FRIEND CHICKEN     | 10    |        | 10         | false    | Activo |
+| #    | HELADERÍAS KFC             | 11    |        | 10         | false    | Activo |
+| #    | JUAN VALDEZ                | 12    |        | 10         | false    | Activo |
+| #    | MENESTRAS DEL NEGRO        | 14    |        | 10         | false    | Activo |
+| #    | TROPI BURGER               | 16    |        | 10         | false    | Activo |
+| #    | ARRECIFE                   | 18    |        | 10         | false    | Activo |
+| #    | IL CAPPO                   | 22    |        | 10         | false    | Activo |
+| #    | CAFÉ ASTORIA               | 23    |        | 10         | false    | Activo |
+| #    | CASA RES                   | 25    |        | 10         | false    | Activo |
+| #    | MENESTRAS DEL NEGRO YACHAY | 26    |        | 10         | false    | Activo |
+| #    | LA ESPAÑOLA YACHAY         | 38    |        | 10         | false    | Activo |
+| #    | DOLCE INCONTRO             | 28    |        | 10         | false    | Activo |
+| #    | IL CAPPO N                 | 34    |        | 10         | false    | Activo |
+| #    | FEDERER                    | 35    |        | 10         | false    | Activo |
+| #    | BASKIN ROBBINS 1           | 36    |        | 10         | false    | Activo |
+| #    | CINNABON                   | 37    |        | 10         | false    | Activo |
+| #    | NOVOENVENTO                | 38    |        | 10         | false    | Activo |
+
+**11. Lista de transformaciones**: El listado de las transformaciones son generadas en el proyecto INIT, las mismas que son utilizados para configurar los procesos de tipo Transformación.
+
+| code | nombre                                                            | value   | detail | fatherCode | isFather | status |
+| ---- | ----------------------------------------------------------------- | ------- | ------ | ---------- | -------- | ------ |
+| #    | Propagación de Productos del Menú                                 | T001    |        | 11         | false    | Activo |
+| #    | Propagación de Menú                                               | T002    |        | 11         | false    | Activo |
+| #    | Propagación de Preguntas Sugeridas del Menú                       | T003    |        | 11         | false    | Activo |
+| #    | Propagation de Up selling del Menú                                | T004    |        | 11         | false    | Activo |
+| #    | Propagation de Restricciones de Horarios por Menú                 | T005    |        | 11         | false    | Activo |
+| #    | Trasformación catálogo usuario                                    | T006-1  |        | 11         | false    | Activo |
+| #    | Trasformación catálogo impuestos                                  | T006-2  |        | 11         | false    | Activo |
+| #    | Trasformación catálogo moneda                                     | T006-3  |        | 11         | false    | Activo |
+| #    | Trasformación catálogo país                                       | T006-4  |        | 11         | false    | Activo |
+| #    | Trasformación catálogo tipo de producto                           | T006-5  |        | 11         | false    | Activo |
+| #    | Trasformación catálogo provincias por país                        | T006-6  |        | 11         | false    | Activo |
+| #    | Trasformación ciudad por país                                     | T006-7  |        | 11         | false    | Activo |
+| #    | Trasformación catálogo de cadena                                  | T006-8  |        | 11         | false    | Activo |
+| #    | Trasformación catálogo restaurantes por cadena                    | T006-9  |        | 11         | false    | Activo |
+| #    | Trasformación catálogo configuración por cadena                   | T006-10 |        | 11         | false    | Activo |
+| #    | Trasformación catálogo clasificación por cadena                   | T006-11 |        | 11         | false    | Activo |
+| #    | Trasformación catálogo departamentos por cadena                   | T006-12 |        | 11         | false    | Activo |
+| #    | Trasformación catálogo medio de integración por cadena            | T006-13 |        | 11         | false    | Activo |
+| #    | Trasformación catálogo categoría de precio por cadena             | T006-14 |        | 11         | false    | Activo |
+| #    | Trasformación catálogo dispositivo de imágenes de productos       | T006-15 |        | 11         | false    | Activo |
+| #    | Trasformación catálogo estado de categoría del precio de producto | T006-16 |        | 11         | false    | Activo |
+| #    | Trasformación catálogo estado del producto                        | T006-17 |        | 11         | false    | Activo |
+| #    | Trasformación catálogo tipo de preguntas sugeridas                | T006-18 |        | 11         | false    | Activo |
+| #    | Trasformación catálogo dispositivo de imágenes de menú            | T006-19 |        | 11         | false    | Activo |
+| #    | Trasformación catálogo estado de menú                             | T006-20 |        | 11         | false    | Activo |
+| #    | Trasformación catálogo estado de preguntas sugeridas              | T006-21 |        | 11         | false    | Activo |
+| #    | Trasformación catálogo categoría menú                             | T006-22 |        | 11         | false    | Activo |
+| #    | Trasformación para el catálogo imagen categoría menú              | T007-1  |        | 11         | false    | Activo |
+| #    | Trasformación combinar clasificaciones y cadena                   | T008-1  |        | 11         | false    | Activo |
+| #    | Trasformación combinar medio de integración y cadena              | T008-2  |        | 11         | false    | Activo |
+| #    | Trasformación combinar menú agrupación y cadena                   | T008-3  |        | 11         | false    | Activo |
+| #    | Trasformación descombinar tipo de producto                        | T009-1  |        | 11         | false    | Activo |
+| #    | Trasformación combinar upselling y cadena                         | T008-4  |        | 11         | false    | Activo |
+| #    | Trasformación restricciones de agrupación de menú                 | T008-5  |        | 11         | false    | Activo |
+| #    | Trasformación restricciones de menú                               | T008-6  |        | 11         | false    | Activo |
+| #    | Trasformación restricciones de producto                           | T008-7  |        | 11         | false    | Activo |
+| #    | Trasformación para la homologación                                | H001    |        | 11         | false    | Activo |
 
 
+**10. Lista de integradores**: En el listado de los integradores se encuentran principalmente las rutas en donde se encuentra el proyecto ETL encargado de ejecutar los procesos configurados .
+
+| code | nombre                 | value                                     | detail | fatherCode | isFather | status |
+| ---- | ---------------------- | ----------------------------------------- | ------ | ---------- | -------- | ------ |
+| #    | mxpv2.integration.init | http://135.237.217.108:5000/api/v1/facade |        | 12         | false    | Activo |
 
 
 ## 3. Riesgos
@@ -195,6 +243,3 @@ Los catálogos hijos ayudan a organizar la información de manera jerárquica al
 - Los catálogos padre deben ser creados siempre en el mismo orden, caso contrario no funcionará el flujo del sistema.
 
 ---
-
-**Fecha de Creación:** Septiembre 1014  
-**Autor:** Alba Soto
