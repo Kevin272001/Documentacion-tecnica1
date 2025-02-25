@@ -47,6 +47,8 @@ Administrar los adaptadores mediante una interfaz de usuario intuitiva y funcion
 1. Cuando el registro se haya guardado de manera exitosa debe redirigir a la pantalla Listar adaptador.
 1. Debe poseer un botón "Regresar" el cual debe redirigir a la pantalla Listar adaptadores.
 1. El nuevo registro debe visualizar en la lista de adaptadores inmediatamente después de guardar.
+1. No se deben permitir registros duplicados en el sistema con el mismo nombre y versión.
+1. Al crear o modificar un registro, solo se podrán crear con estados que pertenezcan al listado de "estados generales" predefinido y el sistema debe mostrar un mensaje en caso de error e impedir la creación del registro.
 
 ### 2.3 Editar servidor
 
@@ -62,6 +64,8 @@ Administrar los adaptadores mediante una interfaz de usuario intuitiva y funcion
 1. Cuando el registro se haya guardado de manera exitosa debe redirigir a la pantalla Listara adaptadores.
 1. Debe poseer un botón "Regresar" el cual debe redirigir a la pantalla Listar adaptadores.
 1. El registro editado se debe visualizar en la lista de adaptadores inmediatamente después de guardar.
+1. No se deben permitir registros duplicados en el sistema con el mismo nombre y versión.
+1. Al crear o modificar un registro, solo se podrán crear con estados que pertenezcan al listado de "estados generales" predefinido y el sistema debe mostrar un mensaje en caso de error e impedir la creación del registro.
 
 ### 2.4 Comportamientos del sistema
 

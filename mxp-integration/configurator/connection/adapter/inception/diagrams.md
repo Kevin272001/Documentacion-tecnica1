@@ -17,4 +17,4 @@ La misma que contiene los siguientes atributos:
 | typeId   | Código interno del tipo de adaptador, obtenido desde catálogo                 |
 | statusId | Estado actual del registro, referenciado mediante un identificador de estado. |
 
-![adaptador](/assets/diagramas/uml/adaptador.png)
+![adaptador](/mxp-integration/configurator/assets/diagramas/uml/adaptador.png)

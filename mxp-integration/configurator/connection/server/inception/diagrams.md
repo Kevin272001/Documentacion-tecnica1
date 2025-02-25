@@ -17,10 +17,10 @@ La misma que contiene los siguientes atributos:
 | url      | URL o IP donde se encuentra alojado el servidor                               |
 | statusId | Estado actual del registro, referenciado mediante un identificador de estado. |
 
-![servidor](/assets/diagramas/uml/servidor.png)
+![servidor](/mxp-integration/configurator/assets/diagramas/uml/servidor.png)
 
 ## 2. Diagrama de proceso
 
 Los diagramas de proceso permiten representar de manera visual las actividades, decisiones, roles y flujos involucrados en la gestión de servidores, tales como listar, buscar, crear, editar, activar e inactivar servidores.
 
-![servidor](/assets/diagramas/bpm/servidor.png)
+![servidor](/mxp-integration/configurator/assets/diagramas/bpm/servidor.png)

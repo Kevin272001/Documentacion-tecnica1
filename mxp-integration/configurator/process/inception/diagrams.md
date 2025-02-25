@@ -1,4 +1,4 @@
 # Administrar Procesos
 
 ## 1. Diagrama de clase
-## 1. Diagrama de secuencia
+![process](/mxp-integration/configurator/assets/diagramas/uml/process.png)

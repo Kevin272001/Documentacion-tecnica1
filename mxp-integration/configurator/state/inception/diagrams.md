@@ -16,4 +16,4 @@ Esta clase es fundamental para la gestión y administración de los estados en t
 | color      | Color del texto de estado, que se utiliza en la interfaz de usuario.             |
 | background | Color de fondo relacionado con el estado, utilizado en la representación visual. |
 
-![state](/assets/diagramas/uml/state.png)
+![state](/mxp-integration/configurator/assets/diagramas/uml/state.png)

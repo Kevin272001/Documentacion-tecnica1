@@ -53,6 +53,8 @@ Administrar los repositorios mediante una interfaz de usuario intuitiva y funcio
 7. Cuando el registro se haya guardado de manera exitosa debe redirigir a la pantalla Listar repositorio.
 8. El nuevo registro debe visualizar en la lista de repositorios inmediatamente después de guardar.
 9. Debe poseer un botón "Regresar" el cual debe redirigir a la pantalla Listar repositorio.
+10. No se deben permitir registros duplicados que coincidan en el nombre de la base de datos, puerto y usuario.
+11. Al crear o modificar un registro, solo se podrán crear con estados que pertenezcan al listado de "estados generales" predefinido y el sistema debe mostrar un mensaje en caso de error e impedir la creación del registro.
 
 ### 2.3 Formulario editar repositorio
 
@@ -71,14 +73,16 @@ Administrar los repositorios mediante una interfaz de usuario intuitiva y funcio
 6. Cuando el registro se haya guardado de manera exitosa debe redirigir a la pantalla Listar repositorio.
 7. El registro actualizado debe visualizar en la lista de repositorios inmediatamente después de guardar.
 8. Debe poseer un botón "Regresar" el cual debe redirigir a la pantalla Listar repositorio.
+9. No se deben permitir registros duplicados que coincidan en el nombre de la base de datos, puerto y usuario.
+10. Al crear o modificar un registro, solo se podrán crear con estados que pertenezcan al listado de "estados generales" predefinido y el sistema debe mostrar un mensaje en caso de error e impedir la creación del registro.
 
 ### 2.4 Comportamiento del sistema
 
-1. La búsqueda de productos y la paginación deben realizarse de manera rápida, con un tiempo de respuesta de 1 a 2 segundos.
-1. Para cargas extensas se usará lazy loading, máximo 100.
-1. El sistema debe validar que no se ingresen caracteres especiales en el campo de entrada, para prevenir ataques de scripting. Solo se permitirán letras, números y espacios.
-1. Se debe mostrar un indicador de carga visible al usuario después de hacer clic en "Guardar" o "Editar" y debe permanecer hasta que se muestre el mensaje de confirmación correspondiente.
-1. El sistema debe implementar una función de encriptación robusta para las contraseñas almacenadas en el módulo de repositorio. Esta medida es esencial para proteger datos sensibles y garantizar que las contraseñas no puedan ser accedidas o capturadas bajo ninguna circunstancia.
+- La búsqueda de productos y la paginación deben realizarse de manera rápida, con un tiempo de respuesta de 1 a 2 segundos.
+- Para cargas extensas se usará lazy loading, máximo 100.
+- El sistema debe validar que no se ingresen caracteres especiales en el campo de entrada, para prevenir -aques de scripting. Solo se permitirán letras, números y espacios.
+- Se debe mostrar un indicador de carga visible al usuario después de hacer clic en "Guardar" o "Editar" y debe -rmanecer hasta que se muestre el mensaje de confirmación correspondiente.
+- El sistema debe implementar una función de encriptación robusta para las contraseñas almacenadas en el módulo de repositorio. Esta medida es esencial para proteger datos sensibles y garantizar que las contraseñas no puedan ser accedidas o capturadas bajo ninguna circunstancia.
 
 ## 3. Riesgos
 La ausencia de un módulo de administración de usuarios, existe el riesgo de que se requiera crear un registro nuevo cada vez que un usuario distinto intente acceder a una base de datos ya registrada. Esta situación podría llevar a la duplicación de registros y a la proliferación de usuarios innecesarios, complicando la gestión de accesos y aumentando el riesgo de errores.
