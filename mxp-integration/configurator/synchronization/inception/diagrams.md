@@ -23,26 +23,26 @@ El diagrama de clases tiene como elemento central la clase **Synchronization**, 
 
 
 
-![sync](/assets/diagramas/uml/sync_class.png)
+![sync](/mxp-integration/configurator/assets/diagramas/uml/sync_class.png)
 
 ## 2. Diagrama de secuencia
 
-![Ad sincronización general](/assets/diagramas/uml/Ad_Sincronizacion_general.png)
+![Ad sincronización general](/mxp-integration/configurator/assets/diagramas/uml/Ad_Sincronizacion_general.png)
 
-![Ad sincronización crear](/assets/diagramas/uml/Ad_Sincronizacion_crear.png)
+![Ad sincronización crear](/mxp-integration/configurator/assets/diagramas/uml/Ad_Sincronizacion_crear.png)
 
-![Ad sincronización buscar](/assets/diagramas/uml/Ad_Sincronizacion_buscar.png)
+![Ad sincronización buscar](/mxp-integration/configurator/assets/diagramas/uml/Ad_Sincronizacion_buscar.png)
 
-![Ad sincronización ejecutar](/assets/diagramas/uml/Ad_Sincronizacion_ejecutar.png)
+![Ad sincronización ejecutar](/mxp-integration/configurator/assets/diagramas/uml/Ad_Sincronizacion_ejecutar.png)
 
-![Ad sincronización activar](/assets/diagramas/uml/Ad_Sincronizacion_activar.png)
+![Ad sincronización activar](/mxp-integration/configurator/assets/diagramas/uml/Ad_Sincronizacion_activar.png)
 
-![Ad sincronización inactivar](/assets/diagramas/uml/Ad_Sincronizacion_inactivar.png)
+![Ad sincronización inactivar](/mxp-integration/configurator/assets/diagramas/uml/Ad_Sincronizacion_inactivar.png)
 
-![Ad sincronización editar](/assets/diagramas/uml/Ad_Sincronizacion_editar.png)
+![Ad sincronización editar](/mxp-integration/configurator/assets/diagramas/uml/Ad_Sincronizacion_editar.png)
 
-![Ad sincronización eliminar](/assets/diagramas/uml/Ad_Sincronizacion_eliminar.png)
+![Ad sincronización eliminar](/mxp-integration/configurator/assets/diagramas/uml/Ad_Sincronizacion_eliminar.png)
 
 ## 3. Diagrama de proceso
 
-![flujo](/assets/diagramas/bpm/sync.png)
+![flujo](/mxp-integration/configurator/assets/diagramas/bpm/sync.png)

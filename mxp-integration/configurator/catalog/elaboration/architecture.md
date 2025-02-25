@@ -11,7 +11,7 @@ La arquitectura hexagonal brinda los siguientes beneficios:
 3. Facilitar la realización de pruebas unitarias.
 4. Mejorar la escalabilidad y el rendimiento
 
-![arquitectura](/assets/arquitectura.png)
+![arquitectura](/mxp-integration/configurator//assets/arquitectura.png)
 
 ### 1.1 Componentes de la arquitectura hexagonal
 

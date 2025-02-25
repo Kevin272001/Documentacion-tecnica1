@@ -31,13 +31,11 @@ El módulo abarca las siguientes funcionalidades principales:
    - **Hora de sincronización:** Deberá mostrar hora de la sincronización configurada o la hora de ejecución. Se debe visualizar la fecha seguido de la hora Ej:12/09/2024 01:00:00
    - **Estados:** Campo de texto, donde se visualiza la situación de la información sincronizada, los cuales deben ser generados por el sistema. Los estados de la sincronización son:
 
-     - **Exitoso**: Estado generado por el sistema, cuando la información se sincroniza sin problema
+     - **Exitoso**: Estado generado por el sistema, cuando todas las integraciones tienen el estado exitoso.
 
      - **En ejecución:** Estado enviado por el usuario cuando presiona la acción Ejecutar.
 
      - **Error:** Estado generado por el sistema, Cuando la información no fue sincronizada de manera correcta
-
-     - **Cancelado:** Estado enviado por el usuario, el cual se visualiza, cuando el usuario presiona la opción Cancelar.
 
      - **Programado:** Estado enviado por el usuario, cuando decide no ejecutar de manera inmediata al momento de crear y lo programa para fechas futuras.
        Hora de sincronización: El sistema genera la hora de ejecución cuando el estado de la sincronización no es Programado. Así como también se podrá visualizar la hora que el usuario colocó al momento de programar la sincronización.
@@ -48,12 +46,12 @@ El módulo abarca las siguientes funcionalidades principales:
      - **Editar**: Permite al usuario editar los datos de sincronización únicamente cuando la sincronización se encuentre en estado programado.
      - **Eliminar**: Elimina el registro de sincronización, mostrando previamente un mensaje de confirmación.
      - **Ejecutar**: La opción de ejecutar permite al usuario volver a realizar la sincronización. La opción debe estar deshabilitada cuando el estado de la sincronización sea Cancelado y En ejecución.
-     - **Cancelar**: Suspende la sincronización cambiando el estado del registro a Cancelado, pero se mantiene el registro, para que el usuario pueda volver a activar. Se debe mostrar un mensaje de confirmación previo a la cancelación.
+     - **Estado**: Al presionarlo, le permite navegar a la pantalla "Detalle de sincronización", donde podrá visualizar los estados del resultado de la ejecución.
 
-1. Debe permitir la búsqueda de la información presentada en la tabla, mediante el campo nombre. La búsqueda a realizar deberá ser mediante un enter.
+2. Debe permitir la búsqueda de la información presentada en la tabla, mediante el campo nombre. La búsqueda a realizar deberá ser mediante un enter.
 
-1. Debe tener una paginación de 10, 20,50,100
-1. Debe poseer un botón "Nueva sincronización" donde le permita navegar al formulario de creación.
+3. Debe tener una paginación de 10, 20,50,100
+4. Debe poseer un botón "Nueva sincronización" donde le permita navegar al formulario de creación.
 
 ### Crear Sincronizaciones
 
@@ -61,23 +59,19 @@ El formulario de debe poseer los siguientes campos:
 
 1. **Nombre de sincronización:** Campo de texto alfanumérico obligatorio con un máximo de 100 caracteres para ingresar el nombre de la sincronización.
 1. **Integraciones:** Campo de tipo multiselect obligatorio donde el usuario puede seleccionar una o varias integraciones previamente creadas, las cuales deben cargar mediante el listado de integraciones.
-1. **Franquicia:** Campo de texto opcional de tipo select, para seleccionar el nombre de la franquicia.
-1. **Usuario:** Campo de texto opcional donde se ingresa el código del usuario ejecutado
-1. **Observaciones:** Campo de texto generado por el sistema, donde muestra el detalla de la sincronización realizada.
-1. **Hora de sincronización:** Es enviado por el usuario, cuando es programado.
-1. **Estado:** Los estados son siguientes
-   - **Exitoso**: Estado generado por el sistema, cuando la información se sincroniza sin problema
+2. **Hora de sincronización:** Es enviado por el usuario, cuando es programado.
+3. **Estado:** Los estados son siguientes
+   - **Exitoso**: Estado generado por el sistema, cuando la información se sincroniza sin problema.
    - **En ejecución:** Estado enviado por el usuario cuando presiona la acción Ejecutar.​
    - **Error**: Estado generado por el sistema, Cuando la información no fue sincronizada de manera correcta
-   - **Cancelado**: Estado enviado por el usuario, el cual se visualiza, cuando el usuario presiona la opción Cancelar.
    - **Programado**: Estado enviado por el usuario, cuando decide no ejecutar de manera inmediata al momento de crear y lo programa para fechas futuras.
-1. **Programar sincronización:** Campo de tipo toggle switch, que indica si la sincronización es programada si o no
+4. **Programar sincronización:** Campo de tipo toggle switch, que indica si la sincronización es programada si o no
    - No: La sincronización se ejecuta de manera inmediata y la hora de ejecución es genera por el sistema.
    - Si: La sincronización es de manera programada y el usuario puede navegar al formulario de configuración.
 
 ### Editar Sincronizaciones
 
-El formulario de editar es visible únicamente cuando el estado de la sincronización es _Programada_ con los siguientes campos precargados .
+El formulario de editar es visible únicamente cuando el estado de la sincronización es **_Programada_** con los siguientes campos precargados .
 
 1. **Nombre de sincronización:** Campo de texto alfanumérico obligatorio con un máximo de 100 caracteres para ingresar el nombre de la sincronización.
 2. **Integraciones**: Campo de tipo multiselect obligatorio donde el usuario puede seleccionar una o varias integraciones previamente creadas, las cuales deben cargar mediante el listado de integraciones.
@@ -86,9 +80,7 @@ El formulario de editar es visible únicamente cuando el estado de la sincroniza
 ### Comportamiento del sistema
 
 - La información deberá ser sincronizada en su totalidad, caso contrario deberá presentar el estado de Error seguido del texto "Error al sincronizar la información" en la columna de observaciones.
-- La acción Ejecutar puede ser presionada máximo 4 veces, una vez superada el límite la acción deberá quedar bloqueada.
-  Se debe realizar intentos hasta 3 del envió a sincronización de forma automática.
-  Cuando el estado de la sincronización no es programado, el sistema debe agregar la fecha y hora de la sincronización
+- Cuando el estado de la sincronización no es programado, el sistema debe agregar la fecha y hora de la sincronización
 
 ## 3. Riesgos
 

@@ -44,13 +44,6 @@ La sincronización está en curso, lo que permite a los usuarios conocer que la 
 | ---------- | ------- | ------- | ---------- |
 | Ejecutando | running | #1D1819 | #DFDEDE    |
 
-**Cancelado**:
-La sincronización ha sido pausada de manera indefinida por lo que el registro será unicamente de lectura.
-
-| text      | key      | color   | background |
-| --------- | -------- | ------- | ---------- |
-| Cancelado | canceled | #810C22 | #FBECD5    |
-
 **Programado**:
 La sincronización ha sido configurado para ejecutarse en un momento futuro, asegurando que se realizará de acuerdo a la fecha y hora configurada, sin intervención manual adicional.
 

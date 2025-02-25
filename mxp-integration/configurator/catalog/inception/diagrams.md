@@ -19,4 +19,4 @@ Esta clase posee los siguientes atributos:
 | isFather   | Indicador booleano que determina si el catálogo es un padre o un hijo.        |
 | statusId   | Estado actual del registro, referenciado mediante un identificador de estado. |
 
-![catalog](/assets/diagramas/uml/catalog.png)
+![catalog](/mxp-integration/configurator/assets/diagramas/uml/catalog.png)
