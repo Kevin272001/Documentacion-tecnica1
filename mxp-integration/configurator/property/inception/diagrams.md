@@ -25,7 +25,7 @@ Estas relaciones permiten gestionar de manera estructurada la entidad a la que p
 | `entityId` | Identificador de la [entidad](/entity/inception/diagrams.md) a la cual pertenece la propiedad. |
 | `statusId` | Identificador del [estado](/state/inception/diagrams.md) actual de la entidad.                 |
 
-![property](/assets/diagramas/uml/property.png)
+![property](/mxp-integration/configurator/assets/diagramas/uml/property.png)
 
 ## 2. Diagrama de caso de uso
 
@@ -49,7 +49,7 @@ El **diagrama de caso de uso** muestra las interacciones entre el actor principa
 
 El diagrama representa gráficamente cómo el usuario interactúa con cada uno de estos casos de uso y módulos dentro del sistema de administración de propiedades.
 
-![caso de uso](/assets/diagramas/uml/property_casoUso.png)
+![caso de uso](/mxp-integration/configurator/assets/diagramas/uml/property_casoUso.png)
 
 ## 3. Diagrama de secuencia
 
@@ -69,16 +69,16 @@ Este diagrama de secuencia muestra el flujo general de cómo un **Usuario** inte
 
 Este diagrama describe de forma clara el flujo de interacción entre el **Usuario**, el **Sistema**, la **Pantalla Correspondiente**, y las **Acciones** que se pueden ejecutar.
 
-![propiedad secuencia](/assets/diagramas/uml/entity_secuencia_administrar.png)
+![propiedad secuencia](/mxp-integration/configurator/assets/diagramas/uml/entity_secuencia_administrar.png)
 
 ### Módulos
 
-![propiedad crear](/assets/diagramas/uml/entity_secuencia_crear.png)
+![propiedad crear](/mxp-integration/configurator/assets/diagramas/uml/entity_secuencia_crear.png)
 
-![propiedad buscar](/assets/diagramas/uml/entity_secuencia_buscar.png)
+![propiedad buscar](/mxp-integration/configurator/assets/diagramas/uml/entity_secuencia_buscar.png)
 
-![propiedad activar](/assets/diagramas/uml/entity_secuencia_activar.png)
+![propiedad activar](/mxp-integration/configurator/assets/diagramas/uml/entity_secuencia_activar.png)
 
-![propiedad inactivar](/assets/diagramas/uml/entity_secuencia_inactivar.png)
+![propiedad inactivar](/mxp-integration/configurator/assets/diagramas/uml/entity_secuencia_inactivar.png)
 
-![propiedad editar](/assets/diagramas/uml/entity_secuencia_editar.png)
+![propiedad editar](/mxp-integration/configurator/assets/diagramas/uml/entity_secuencia_editar.png)
