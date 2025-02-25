@@ -29,7 +29,7 @@ El **diagrama de clase** muestra la estructura del sistema mediante dos clases p
 
 Estas clases están relacionadas a través de sus atributos `statusId` en **Entity** y `id` en **Estate**, lo que permite a las entidades tener un estado definido en el sistema.
 
-![entidad](/assets/diagramas/uml/entity.png)
+![entidad](/mxp-integration/configurator/assets/diagramas/uml/entity.png)
 
 ## 2. Diagrama de caso de uso
 
@@ -53,7 +53,7 @@ El **diagrama de caso de uso** muestra las interacciones entre el actor principa
 
 El diagrama representa gráficamente cómo el usuario interactúa con cada uno de estos casos de uso y módulos dentro del sistema de administración de entidades.
 
-![entidad caso de uso](/assets/diagramas/uml/entity_casoUso.png)
+![entidad caso de uso](/mxp-integration/configurator/assets/diagramas/uml/entity_casoUso.png)
 
 ## 3. Diagrama de secuencia
 
@@ -73,16 +73,16 @@ Este diagrama de secuencia muestra el flujo general de cómo un **Usuario** inte
 
 Este diagrama describe de forma clara el flujo de interacción entre el **Usuario**, el **Sistema**, la **Pantalla Correspondiente**, y las **Acciones** que se pueden ejecutar.
 
-![entidad secuencia](/assets/diagramas/uml/entity_secuencia_administrar.png)
+![entidad secuencia](/mxp-integration/configurator/assets/diagramas/uml/entity_secuencia_administrar.png)
 
 ### Módulos
 
-![entidad crear](/assets/diagramas/uml/entity_secuencia_crear.png)
+![entidad crear](/mxp-integration/configurator/assets/diagramas/uml/entity_secuencia_crear.png)
 
-![entidad buscar](/assets/diagramas/uml/entity_secuencia_buscar.png)
+![entidad buscar](/mxp-integration/configurator/assets/diagramas/uml/entity_secuencia_buscar.png)
 
-![entidad activar](/assets/diagramas/uml/entity_secuencia_activar.png)
+![entidad activar](/mxp-integration/configurator/assets/diagramas/uml/entity_secuencia_activar.png)
 
-![entidad inactivar](/assets/diagramas/uml/entity_secuencia_inactivar.png)
+![entidad inactivar](/mxp-integration/configurator/assets/diagramas/uml/entity_secuencia_inactivar.png)
 
-![entidad editar](/assets/diagramas/uml/entity_secuencia_editar.png)
+![entidad editar](/mxp-integration/configurator/assets/diagramas/uml/entity_secuencia_editar.png)

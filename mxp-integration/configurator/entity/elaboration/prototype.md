@@ -10,28 +10,28 @@ El **Prototipo Listar** es la pantalla principal en el módulo de administració
 
 Esta pantalla es crucial, ya que permite ver los cambios y características de los objetos y sirve como punto de acceso a las demás acciones del sistema.
 
-![pantalla listar](/assets/prototypes/entity/listar.png)
+![pantalla listar](/mxp-integration/configurator/assets/prototypes/entity/listar.png)
 
 ### 1.2 Crear entidades
 
 El **Prototipo Crear** permite al usuario agregar nuevas entidades al sistema. Esta acción involucra rellenar los campos requeridos, como el repositorio, nombre, tipo de la entidad, para luego guardar la nueva entidad en la base de datos.
 
-![pantalla Crear](/assets/prototypes/entity/crear.png)
+![pantalla Crear](/mxp-integration/configurator/assets/prototypes/entity/crear.png)
 
 ### 1.3 Editar entidades
 
 El **Prototipo Editar** está diseñado para modificar la información de una entidad existente. Los usuarios pueden cambiar los atributos de la entidad, como el nombre o el repositorio al que pertenece, manteniendo actualizada la información en el sistema.
 
-![pantalla Editar](/assets/prototypes/entity/editar.png)
+![pantalla Editar](/mxp-integration/configurator/assets/prototypes/entity/editar.png)
 
 ### 1.4 Activar entidades
 
 El **Prototipo Activar** permite reactivar entidades previamente inactivas. Una vez activada, la entidad estará disponible nuevamente para ser utilizada dentro del sistema.
 
-![pantalla Activar](/assets/prototypes/entity/activar.png)
+![pantalla Activar](/mxp-integration/configurator/assets/prototypes/entity/activar.png)
 
 ### 1.5 Inactivar entidades
 
 El **Prototipo Inactivar** permite desactivar temporalmente una entidad del sistema. Al inactivarla, la entidad ya no estará disponible para su uso, pero su información se mantendrá almacenada.
 
-![pantalla Inactivar](/assets/prototypes/entity/inactivar.png)
+![pantalla Inactivar](/mxp-integration/configurator/assets/prototypes/entity/inactivar.png)
