@@ -80,6 +80,6 @@ El formulario de poseer los siguientes campos:
 1. Para cargas extensas se usará lazy loading, maximo 100.
 1. El sistema debe validar que no se ingresen caracteres especiales en el campo de entrada, para prevenir ataques de scripting. Solo se permitirán letras, números y espacios.
 1. Se debe mostrar un indicador de carga visible al usuario después de hacer clic en "Guardar" o "Editar" y debe permanecer hasta que se muestre el mensaje de confirmación correspondiente.
-1. Cuando el usuario seleccione otra entidad y existan propiedades registradas en la tabla, se debe mostrar un mensaje de confirmación sobre la acción que está a punto de realizar.
+
 
 ## 3. Riesgos
