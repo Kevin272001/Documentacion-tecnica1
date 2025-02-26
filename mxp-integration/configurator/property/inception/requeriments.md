@@ -40,7 +40,7 @@ Listar las propiedades en una tabla , ordenadas en forma descendente por fecha d
 
 El formulario de poseer los siguientes campos:
 
-- **Entidad:** Campo obligatorio de tipo select de selección única, utilizado para elegir la entidad para la cual se crearán las propiedades. Este campo se carga dinámicamente a través del endpoint listar entidad.
+- **Entidad:** Campo obligatorio de tipo select de selección única, utilizado para elegir la entidad para la cual se crearán las propiedades. Este campo se carga dinámicamente a través del endpoint listar entidad y solo serán visibles los registros en estado activo.
 - **Nombre:** Campo obligatorio de tipo texto para ingresar caracteres alfanuméricos con una longitud máxima de 200 caracteres, donde se pueda ingresar el nombre de la propiedad.
 
 - **Tipo:** Campo obligatorio para la lista desplegable del tipo de dato de selección única ,el cual se carga mediante el endpoint de catálogo Ej: string, object, int, char, etc
@@ -60,7 +60,7 @@ El formulario de poseer los siguientes campos:
 
 1. Todos los campos son editables:
 
-   - **Entidad**: Campo obligatorio de tipo select de selección única, utilizado para elegir la entidad para la cual se crearán las propiedades. Este campo se carga dinámicamente a través del endpoint listar entidad.
+   - **Entidad**: Campo obligatorio de tipo select de selección única, utilizado para elegir la entidad para la cual se crearán las propiedades. Este campo se carga dinámicamente a través del endpoint listar entidad y solo serán visibles los registros en estado activo.
    - **Nombre**: Campo obligatorio de tipo texto para ingresar caracteres alfanuméricos con una longitud máxima de 200 caracteres, donde se pueda - ingresar el nombre de la propiedad.
    - **Tipo**: Campo obligatorio para la lista desplegable del tipo de dato de selección única ,el cual se carga mediante el endpoint de catálogo Ej: string, object, int, char, etc
 
