@@ -19,7 +19,7 @@ Administrar los repositorios mediante una interfaz de usuario intuitiva y funcio
 1. Listar los repositorios en una tabla , ordenadas en forma descendente por fecha de creación, con los siguientes columnas:
 
       - **Code**: Campo alfanumérico obligatorio, con un máximo de 10 caracteres, que debe ser generado de forma auto incremental por el sistema. Ej R001
-      - **Base de datos**: Campo de de texto, donde se visualiza el nombre de la base de datos.
+      - **Repositorio**: Campo de de texto, donde se visualiza el nombre del repositorio.
       - **Puerto**: Campo de tipo numérico, para visualizar el número de puerto por el cual se puede conectar.
       - **Usuario**: Campo de texto, para visualizar el nombre del usuario mediante el cual se conecta a la base de datos.
       - **Estado**: Los estados son:
