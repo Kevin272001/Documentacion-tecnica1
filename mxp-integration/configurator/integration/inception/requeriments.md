@@ -52,6 +52,7 @@ El módulo de Administrar Integraciones cubre las siguientes funcionalidades:
      - Editar: Permite editar el registro cuando no se encuentra relacionado con una integración
 
      - Inactivar: El registro cambia a un estado inactivo cuando no está asociado a una sincronización, convirtiéndose en un registro de solo lectura y quedando excluido en futuras sincronizaciones.
+     - Previsualizar: Permita navegar a la pantalla visualizar integración.
 
 1. Cuando el registro se encuentra asociado a una sincronización no se puede inactivar el registro se debe presentar un mensaje "No es posible inactivar el registro porque está siendo utilizado en otro módulo".
 1. Debe permitir la búsqueda de la información presentada en la tabla, mediante el campo nombre de la 1. integración. La búsqueda se deberá realizar al presionar la tecla "Enter" después de ingresar un mínimo de3 caracteres. El campo buscar deberá tener la respectiva validación donde se permita letras, números y espacios.
@@ -108,6 +109,11 @@ El módulo de Administrar Integraciones cubre las siguientes funcionalidades:
 9.  El registro modificado debe aparecer como primer registro en la lista de integraciones.
 10. El proceso que se encuentra agregado en la tabla, no debe ser visible en el combo desplegable de procesos
 11. Al modificar un registro, solo se podrán crear con estados que pertenezcan al listado de "estados generales" predefinido y el sistema debe mostrar un mensaje en caso de error e impedir la creación del registro.
+
+### Pantalla de visualización integración
+1. La pantalla visualizar integración debe permitir visualizar la petición de la integración en un formato JSON. La infromación solo será de lectura.
+1. Debe poseer un botón que me permita copiar el json.
+1. Debe existir un botón Regresar que me permita regresar a la pantalla listar integraciones.
 
 ### Comportamiento del sistema
 

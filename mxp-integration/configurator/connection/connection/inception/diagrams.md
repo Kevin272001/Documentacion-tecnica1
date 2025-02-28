@@ -21,6 +21,6 @@ El diagrama de clases tiene como elemento central la clase **connection**, que r
 | `adapterId`    | UUID del [adaptador](/mxp-integration/configurator/connection/adapter/inception/diagrams.md) seleccionado.      |
 | `repositoryId` | UUID del [repositorio](/mxp-integration/configurator/connection/repository/inception/diagrams.md) seleccionado. |
 | `statusId`     | UUID del [estado](/mxp-integration/configurator/state/inception/diagrams.md) de la conexión.                                           |
-| `description`  | Texto para el detalla la conexión.                                                                              |
+| `description`  | Texto para el detalle de la conexión.                                                                              |
 
 ![adaptador](/mxp-integration/configurator/assets/diagramas/uml/connection.png)

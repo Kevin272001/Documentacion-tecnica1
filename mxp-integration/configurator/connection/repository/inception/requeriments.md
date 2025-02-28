@@ -34,6 +34,8 @@ Administrar los repositorios mediante una interfaz de usuario intuitiva y funcio
 2. Debe permitir la búsqueda de la información presentada en la tabla, mediante el campo base de datos. La búsqueda se deberá realizar al presionar la tecla "Enter" después de ingresar un mínimo de 3 caracteres. El campo buscar deberá tener la respectiva validación donde se permita letras, números y espacios.
 3. Debe tener una paginación de 20,50,100
 4. Debe poseer un botón "Crear repositorio" donde le permita navegar a un formulario
+5. Restricción de inactivación para conexiones: No se permitirá inactivar un repositorio si se encuentra vinculado a una conexión. La aplicación debe restringir la inactivación mostrando un mensaje "No es posible inactivar el registro porque está siendo utilizado en otro módulo."
+Restricción de inactivación para entidades: No se permitirá inactivar un repositorio si se encuentra vinculado con una entidad activa. La aplicación debe restringir la inactivación mostrando un mensaje "No es posible inactivar el registro porque está siendo utilizado en otro módulo."
 
 ### 2.2 Formulario crear repositorio
 

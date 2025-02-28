@@ -59,7 +59,7 @@ El módulo contiene las siguientes funciones principales:
 1. Debe poseer un botón "Regresar" el cual debe redirigir a la pantalla Listar conexiones.
 1. El nuevo registro debe visualizar en la lista de repositorios inmediatamente después de guardar.
 
-### Editar servidor
+### Editar conexión
 
 Al acceder al formulario de edición, los campos deben estar pre cargados con los datos del elemento a editar.
 

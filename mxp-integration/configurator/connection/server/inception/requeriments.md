@@ -31,6 +31,7 @@ Gestionar los servidores mediante una interfaz de usuario intuitiva y funcional,
 2. Debe permitir la búsqueda de la información presentada en la tabla, mediante el campo URL. La búsqueda se deberá realizar al presionar la tecla "Enter" después de ingresar un mínimo de 3 caracteres. El campo buscar deberá tener la respectiva validación donde se permita letras, números y espacios.
 3. Debe tener una paginación de 20,50,100
 4. Debe poseer un botón "Crear servidor" donde le permita navegar a un formulario
+5.  No se permitirá inactivar un servidor vinculado a una conexión. La aplicación debe verificar y no permitir la inactivación mostrando un mensaje "No es posible inactivar el registro porque está siendo utilizado en otro módulo.
 
 ### 2.2 Crear un servidor
 
