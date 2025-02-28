@@ -40,7 +40,7 @@ Listar las propiedades en una tabla , ordenadas en forma descendente por fecha d
 
 El formulario de poseer los siguientes campos:
 
-- **Entidad:** Campo obligatorio de tipo select de selección única, utilizado para elegir la entidad para la cual se crearán las propiedades. Este campo se carga dinámicamente a través del endpoint listar entidad.
+- **Entidad:** Campo obligatorio de tipo select de selección única, utilizado para elegir la entidad para la cual se crearán las propiedades. Este campo se carga dinámicamente a través del endpoint listar entidad y solo serán visibles los registros en estado activo.
 - **Nombre:** Campo obligatorio de tipo texto para ingresar caracteres alfanuméricos con una longitud máxima de 200 caracteres, donde se pueda ingresar el nombre de la propiedad.
 
 - **Tipo:** Campo obligatorio para la lista desplegable del tipo de dato de selección única ,el cual se carga mediante el endpoint de catálogo Ej: string, object, int, char, etc
@@ -60,7 +60,7 @@ El formulario de poseer los siguientes campos:
 
 1. Todos los campos son editables:
 
-   - **Entidad**: Campo obligatorio de tipo select de selección única, utilizado para elegir la entidad para la cual se crearán las propiedades. Este campo se carga dinámicamente a través del endpoint listar entidad.
+   - **Entidad**: Campo obligatorio de tipo select de selección única, utilizado para elegir la entidad para la cual se crearán las propiedades. Este campo se carga dinámicamente a través del endpoint listar entidad y solo serán visibles los registros en estado activo.
    - **Nombre**: Campo obligatorio de tipo texto para ingresar caracteres alfanuméricos con una longitud máxima de 200 caracteres, donde se pueda - ingresar el nombre de la propiedad.
    - **Tipo**: Campo obligatorio para la lista desplegable del tipo de dato de selección única ,el cual se carga mediante el endpoint de catálogo Ej: string, object, int, char, etc
 
@@ -80,6 +80,6 @@ El formulario de poseer los siguientes campos:
 1. Para cargas extensas se usará lazy loading, maximo 100.
 1. El sistema debe validar que no se ingresen caracteres especiales en el campo de entrada, para prevenir ataques de scripting. Solo se permitirán letras, números y espacios.
 1. Se debe mostrar un indicador de carga visible al usuario después de hacer clic en "Guardar" o "Editar" y debe permanecer hasta que se muestre el mensaje de confirmación correspondiente.
-1. Cuando el usuario seleccione otra entidad y existan propiedades registradas en la tabla, se debe mostrar un mensaje de confirmación sobre la acción que está a punto de realizar.
+
 
 ## 3. Riesgos
