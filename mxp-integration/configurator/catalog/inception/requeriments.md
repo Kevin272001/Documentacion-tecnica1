@@ -64,7 +64,7 @@ Los catálogos hijos ayudan a organizar la información de manera jerárquica al
 | ---- | --------------- | ----- | ------ | ---------- | -------- | ------ |
 | 20    | Extract         | E     |        | 1          | false    | Activo |
 | 21    | Transform       | T     |        | 1          | false    | Activo |
-| 21    | Load            | L     |        | 1          | false    | Activo |
+| 22    | Load            | L     |        | 1          | false    | Activo |
 | 23   | Server          | S     |        | 1          | false    | Activo |
 | 24    | Adapter         | A     |        | 1          | false    | Activo |
 | 25    | Repository      | R     |        | 1          | false    | Activo |
