@@ -62,19 +62,19 @@ Los catálogos hijos ayudan a organizar la información de manera jerárquica al
 
 | code | nombre          | value | detail | fatherCode | isFather | status |
 | ---- | --------------- | ----- | ------ | ---------- | -------- | ------ |
-| #    | Extract         | E     |        | 1          | false    | Activo |
-| #    | Transform       | T     |        | 1          | false    | Activo |
-| #    | Load            | L     |        | 1          | false    | Activo |
-| #    | Server          | S     |        | 1          | false    | Activo |
-| #    | Adapter         | A     |        | 1          | false    | Activo |
-| #    | Repository      | R     |        | 1          | false    | Activo |
-| #    | Connection      | C     |        | 1          | false    | Activo |
-| #    | Process         | p     |        | 1          | false    | Activo |
-| #    | Entity          | N     |        | 1          | false    | Activo |
-| #    | Property        | Y     |        | 1          | false    | Activo |
-| #    | Catalog         | G     |        | 1          | false    | Activo |
-| #    | Integrations    | I     |        | 1          | false    | Activo |
-| #    | Synchronyzation | Z     |        | 1          | false    | Activo |
+| 20    | Extract         | E     |        | 1          | false    | Activo |
+| 21    | Transform       | T     |        | 1          | false    | Activo |
+| 21    | Load            | L     |        | 1          | false    | Activo |
+| 23   | Server          | S     |        | 1          | false    | Activo |
+| 24    | Adapter         | A     |        | 1          | false    | Activo |
+| 25    | Repository      | R     |        | 1          | false    | Activo |
+| 26    | Connection      | C     |        | 1          | false    | Activo |
+| 27    | Process         | p     |        | 1          | false    | Activo |
+| 28   | Entity          | N     |        | 1          | false    | Activo |
+| 29    | Property        | Y     |        | 1          | false    | Activo |
+| 30    | Catalog         | G     |        | 1          | false    | Activo |
+| 31   | Integrations    | I     |        | 1          | false    | Activo |
+| 32   | Synchronyzation | Z     |        | 1          | false    | Activo |
 
 **2. Tipo servidor:** Lista de servidores que se utilizará la pantalla de creación y edición de servidores.
 
