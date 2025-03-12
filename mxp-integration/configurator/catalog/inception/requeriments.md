@@ -53,6 +53,7 @@ Los catálogos padres son los siguientes:
 | 10   | Franquicias                | franchises          |        | null       | true     | Activo |
 | 11   | Listas de transformaciones | list_transform      |        | null       | true     | Activo |
 | 12   | Lista de Integradores      | list_integrator     |        | null       | true     | Activo |
+| 13   | Variables globales         | var_global          |        | null       | true     | Activo |
 
 ### 1.1 Lista de catálogos hijos
 
@@ -62,17 +63,17 @@ Los catálogos hijos ayudan a organizar la información de manera jerárquica al
 
 | code | nombre          | value | detail | fatherCode | isFather | status |
 | ---- | --------------- | ----- | ------ | ---------- | -------- | ------ |
-| 20    | Extract         | E     |        | 1          | false    | Activo |
-| 21    | Transform       | T     |        | 1          | false    | Activo |
-| 22    | Load            | L     |        | 1          | false    | Activo |
+| 20   | Extract         | E     |        | 1          | false    | Activo |
+| 21   | Transform       | T     |        | 1          | false    | Activo |
+| 22   | Load            | L     |        | 1          | false    | Activo |
 | 23   | Server          | S     |        | 1          | false    | Activo |
-| 24    | Adapter         | A     |        | 1          | false    | Activo |
-| 25    | Repository      | R     |        | 1          | false    | Activo |
-| 26    | Connection      | C     |        | 1          | false    | Activo |
-| 27    | Process         | p     |        | 1          | false    | Activo |
+| 24   | Adapter         | A     |        | 1          | false    | Activo |
+| 25   | Repository      | R     |        | 1          | false    | Activo |
+| 26   | Connection      | C     |        | 1          | false    | Activo |
+| 27   | Process         | p     |        | 1          | false    | Activo |
 | 28   | Entity          | N     |        | 1          | false    | Activo |
-| 29    | Property        | Y     |        | 1          | false    | Activo |
-| 30    | Catalog         | G     |        | 1          | false    | Activo |
+| 29   | Property        | Y     |        | 1          | false    | Activo |
+| 30   | Catalog         | G     |        | 1          | false    | Activo |
 | 31   | Integrations    | I     |        | 1          | false    | Activo |
 | 32   | Synchronyzation | Z     |        | 1          | false    | Activo |
 
@@ -189,57 +190,96 @@ Los catálogos hijos ayudan a organizar la información de manera jerárquica al
 
 **11. Lista de transformaciones**: El listado de las transformaciones son generadas en el proyecto INIT, las mismas que son utilizados para configurar los procesos de tipo Transformación.
 
-| code | nombre                                                            | value   | detail | fatherCode | isFather | status |
-| ---- | ----------------------------------------------------------------- | ------- | ------ | ---------- | -------- | ------ |
-| #    | Propagación de Productos del Menú                                 | T001    |        | 11         | false    | Activo |
-| #    | Propagación de Menú                                               | T002    |        | 11         | false    | Activo |
-| #    | Propagación de Preguntas Sugeridas del Menú                       | T003    |        | 11         | false    | Activo |
-| #    | Propagation de Up selling del Menú                                | T004    |        | 11         | false    | Activo |
-| #    | Propagation de Restricciones de Horarios por Menú                 | T005    |        | 11         | false    | Activo |
-| #    | Trasformación catálogo usuario                                    | T006-1  |        | 11         | false    | Activo |
-| #    | Trasformación catálogo impuestos                                  | T006-2  |        | 11         | false    | Activo |
-| #    | Trasformación catálogo moneda                                     | T006-3  |        | 11         | false    | Activo |
-| #    | Trasformación catálogo país                                       | T006-4  |        | 11         | false    | Activo |
-| #    | Trasformación catálogo tipo de producto                           | T006-5  |        | 11         | false    | Activo |
-| #    | Trasformación catálogo provincias por país                        | T006-6  |        | 11         | false    | Activo |
-| #    | Trasformación ciudad por país                                     | T006-7  |        | 11         | false    | Activo |
-| #    | Trasformación catálogo de cadena                                  | T006-8  |        | 11         | false    | Activo |
-| #    | Trasformación catálogo restaurantes por cadena                    | T006-9  |        | 11         | false    | Activo |
-| #    | Trasformación catálogo configuración por cadena                   | T006-10 |        | 11         | false    | Activo |
-| #    | Trasformación catálogo clasificación por cadena                   | T006-11 |        | 11         | false    | Activo |
-| #    | Trasformación catálogo departamentos por cadena                   | T006-12 |        | 11         | false    | Activo |
-| #    | Trasformación catálogo medio de integración por cadena            | T006-13 |        | 11         | false    | Activo |
-| #    | Trasformación catálogo categoría de precio por cadena             | T006-14 |        | 11         | false    | Activo |
-| #    | Trasformación catálogo dispositivo de imágenes de productos       | T006-15 |        | 11         | false    | Activo |
-| #    | Trasformación catálogo estado de categoría del precio de producto | T006-16 |        | 11         | false    | Activo |
-| #    | Trasformación catálogo estado del producto                        | T006-17 |        | 11         | false    | Activo |
-| #    | Trasformación catálogo tipo de preguntas sugeridas                | T006-18 |        | 11         | false    | Activo |
-| #    | Trasformación catálogo dispositivo de imágenes de menú            | T006-19 |        | 11         | false    | Activo |
-| #    | Trasformación catálogo estado de menú                             | T006-20 |        | 11         | false    | Activo |
-| #    | Trasformación catálogo estado de preguntas sugeridas              | T006-21 |        | 11         | false    | Activo |
-| #    | Trasformación catálogo categoría menú                             | T006-22 |        | 11         | false    | Activo |
-| #    | Trasformación para el catálogo imagen categoría menú              | T007-1  |        | 11         | false    | Activo |
-| #    | Trasformación combinar clasificaciones y cadena                   | T008-1  |        | 11         | false    | Activo |
-| #    | Trasformación combinar medio de integración y cadena              | T008-2  |        | 11         | false    | Activo |
-| #    | Trasformación combinar menú agrupación y cadena                   | T008-3  |        | 11         | false    | Activo |
-| #    | Trasformación descombinar tipo de producto                        | T009-1  |        | 11         | false    | Activo |
-| #    | Trasformación combinar upselling y cadena                         | T008-4  |        | 11         | false    | Activo |
-| #    | Trasformación restricciones de agrupación de menú                 | T008-5  |        | 11         | false    | Activo |
-| #    | Trasformación restricciones de menú                               | T008-6  |        | 11         | false    | Activo |
-| #    | Trasformación restricciones de producto                           | T008-7  |        | 11         | false    | Activo |
-| #    | Trasformación para la homologación                                | H001    |        | 11         | false    | Activo |
+| code | nombre                                                            | value  | detail | fatherCode | isFather | status |
+| ---- | ----------------------------------------------------------------- | ------ | ------ | ---------- | -------- | ------ |
+| #    | Propagación de Productos del Menú                                 | T001   |        | 11         | false    | Activo |
+| #    | Propagación de Menú                                               | T002   |        | 11         | false    | Activo |
+| #    | Propagación de Preguntas Sugeridas del Menú                       | T003   |        | 11         | false    | Activo |
+| #    | Propagation de Up selling del Menú                                | T004   |        | 11         | false    | Activo |
+| #    | Propagation de Restriciones de Horarios por Menú                  | T005   |        | 11         | false    | Activo |
+| #    | Trasformación catálogo usuario                                    | T010   |        | 11         | false    | Activo |
+| #    | Trasformación catálogo impuestos                                  | T011   |        | 11         | false    | Activo |
+| #    | Trasformación catálogo moneda                                     | T012   |        | 11         | false    | Activo |
+| #    | Trasformación catálogo país                                       | T013   |        | 11         | false    | Activo |
+| #    | Trasformación catálogo tipo de producto                           | T014   |        | 11         | false    | Activo |
+| #    | Trasformación catálogo provincias por país                        | T015   |        | 11         | false    | Activo |
+| #    | Trasformación ciudad por país                                     | T016   |        | 11         | false    | Activo |
+| #    | Trasformación catálogo para cadena                                | T017   |        | 11         | false    | Activo |
+| #    | Trasformación catálogo restaurantes por cadena                    | T018   |        | 11         | false    | Activo |
+| #    | Trasformación catálogo configuración por cadena                   | T019   |        | 11         | false    | Activo |
+| #    | Trasformación catálogo clasificación por cadena                   | T020   |        | 11         | false    | Activo |
+| #    | Trasformación catálogo departamentos por cadena                   | T021   |        | 11         | false    | Activo |
+| #    | Trasformación catálogo medio de integración por cadena            | T022   |        | 11         | false    | Activo |
+| #    | Trasformación catálogo categoría de precio por cadena             | T023   |        | 11         | false    | Activo |
+| #    | Trasformación catálogo dispositivo de imagenes de productos       | T024   |        | 11         | false    | Activo |
+| #    | Trasformación catálogo estado de categoría del precio de producto | T025   |        | 11         | false    | Activo |
+| #    | Trasformación catálogo estado del producto                        | T026   |        | 11         | false    | Activo |
+| #    | Trasformación catálogo tipo de preguntas                          | T027   |        | 11         | false    | Activo |
+| #    | Trasformación catálogo dispositivo de imagenes de menú            | T028   |        | 11         | false    | Activo |
+| #    | Trasformación catálogo estado de menú                             | T029   |        | 11         | false    | Activo |
+| #    | Trasformación catálogo estado de preguntas sugeridas              | T030   |        | 11         | false    | Activo |
+| #    | Trasformación catálogo categoría menú                             | T031   |        | 11         | false    | Activo |
+| #    | Trasformación para el catálogo imagen categoría menú              | T032   |        | 11         | false    | Activo |
+| #    | Trasformación combinar clasificacione y cadena                    | T033   |        | 11         | false    | Activo |
+| #    | Trasformación combinar medio de integracion y cadena              | T008-2 |        | 11         | false    | Activo |
+| #    | Trasformación combinar menú agrupación y cadena                   | T035   |        | 11         | false    | Activo |
+| #    | Trasformación descombinar tipo de producto                        | T040   |        | 11         | false    | Activo |
+| #    | Trasformación combinar upselling y cadena                         | T036   |        | 11         | false    | Activo |
+| #    | Trasformación agrupación de menú                                  | T037   |        | 11         | false    | Activo |
+| #    | Trasformación restricciones de menú                               | T038   |        | 11         | false    | Activo |
+| #    | Trasformación restricciones de producto                           | T039   |        | 11         | false    | Activo |
+| #    | Trasformación para la homologación                                | H001   |        | 11         | false    | Activo |
 
-
-**10. Lista de integradores**: En el listado de los integradores se encuentran principalmente las rutas en donde se encuentra el proyecto ETL encargado de ejecutar los procesos configurados .
+**12. Lista de integradores**: En el listado de los integradores se encuentran principalmente las rutas en donde se encuentra el proyecto ETL encargado de ejecutar los procesos configurados .
 
 | code | nombre                 | value                                     | detail | fatherCode | isFather | status |
 | ---- | ---------------------- | ----------------------------------------- | ------ | ---------- | -------- | ------ |
 | #    | mxpv2.integration.init | http://135.237.217.108:5000/api/v1/facade |        | 12         | false    | Activo |
 
+**13. Variables globales**: Listado de las variables globales que se usaran en la sincronizaciones .
+
+| code | nombre     | value      | detail | fatherCode | isFather | status |
+| ---- | ---------- | ---------- | ------ | ---------- | -------- | ------ |
+| #    | country    | country    |        | 13         | true     | Activo |
+| #    | enterprise | enterprise |        | 13         | true     | Activo |
+| #    | franchise  | franchise  |        | 13         | true     | Activo |
+| #    | restaurant | restaurant |        | 13         | true     | Activo |
+
+**13.1 Variables de country**: Listado de las variables usadas para país .
+
+| code | nombre      | value       | detail | fatherCode | isFather | status |
+| ---- | ----------- | ----------- | ------ | ---------- | -------- | ------ |
+| #    | countryCode | countryName |        | #          | false    | Activo |
+| #    | countryName | countryName |        | #          | false    | Activo |
+
+**13.2 Variables de enterprise**: Listado de las variables usadas para empresa.
+
+| code | nombre         | value          | detail | fatherCode | isFather | status |
+| ---- | -------------- | -------------- | ------ | ---------- | -------- | ------ |
+| #    | enterpriseCode | enterpriseCode |        | #          | false    | Activo |
+| #    | enterpriseName | enterpriseName |        | #          | false    | Activo |
+
+**13.3 Variables de franchise**: Listado de las variables usadas para empresa.
+
+| code | nombre        | value         | detail | fatherCode | isFather | status |
+| ---- | ------------- | ------------- | ------ | ---------- | -------- | ------ |
+| #    | franchiseCode | franchiseCode |        | #          | false    | Activo |
+| #    | franchiseName | franchiseName |        | #          | false    | Activo |
+
+**13.4 Variables de restaurant**: Listado de las variables usadas para restaurante.
+
+| code | nombre         | value          | detail | fatherCode | isFather | status |
+| ---- | -------------- | -------------- | ------ | ---------- | -------- | ------ |
+| #    | restaurantCode | restaurantCode |        | #          | false    | Activo |
+| #    | restaurantName | restaurantName |        | #          | false    | Activo |
 
 ## 3. Riesgos
 
 - Si no se han creado el registro de prefijo y el registro de catálogo como hijo del prefijo, no será posible agregar nuevos registros a la colección de catálogos.
 - Los catálogos padre deben ser creados siempre en el mismo orden, caso contrario no funcionará el flujo del sistema.
 
----
+## 4. Restricciones
+
+> ⚠ El campo `code` de los catálogos padres no debe ser modificado, ya que esto afectaría la carga de los campos seleccionables en la interfaz de usuario del configurador.
+
+> ⚠ Los campos `code` y `value` de los registros asociados a los prefijos no deben ser modificados, ya que esto impactaría la generación de código en todos los módulos del sistema.
