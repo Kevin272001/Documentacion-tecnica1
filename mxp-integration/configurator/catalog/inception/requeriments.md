@@ -48,12 +48,12 @@ Los catálogos padres son los siguientes:
 | 5    | Tipo proceso               | process_type        |        | null       | true     | Activo |
 | 6    | Tipo de dato               | data_type           |        | null       | true     | Activo |
 | 7    | Tipo operador              | operator_type       |        | null       | true     | Activo |
-| 8    | País                       | country             |        | null       | true     | Activo |
-| 9    | Métodos de consumo         | methods             |        | null       | true     | Activo |
-| 10   | Franquicias                | franchises          |        | null       | true     | Activo |
-| 11   | Listas de transformaciones | list_transform      |        | null       | true     | Activo |
-| 12   | Lista de Integradores      | list_integrator     |        | null       | true     | Activo |
-| 13   | Variables globales         | var_global          |        | null       | true     | Activo |
+| 47    | País                       | country             |        | null       | true     | Activo |
+| 50    | Métodos de consumo         | methods             |        | null       | true     | Activo |
+| 51   | Franquicias                | franchises          |        | null       | true     | Activo |
+| 94   | Lista de Integradores      | list_integrator     |        | null       | true     | Activo |
+| 100   | Listas de transformaciones | list_transform      |        | null       | true     | Activo |
+| 140   | Variables globales         | var_global          |        | null       | true     | Activo |
 
 ### 1.1 Lista de catálogos hijos
 
@@ -63,19 +63,19 @@ Los catálogos hijos ayudan a organizar la información de manera jerárquica al
 
 | code | nombre          | value | detail | fatherCode | isFather | status |
 | ---- | --------------- | ----- | ------ | ---------- | -------- | ------ |
-| 20   | Extract         | E     |        | 1          | false    | Activo |
-| 21   | Transform       | T     |        | 1          | false    | Activo |
-| 22   | Load            | L     |        | 1          | false    | Activo |
-| 23   | Server          | S     |        | 1          | false    | Activo |
-| 24   | Adapter         | A     |        | 1          | false    | Activo |
-| 25   | Repository      | R     |        | 1          | false    | Activo |
-| 26   | Connection      | C     |        | 1          | false    | Activo |
-| 27   | Process         | p     |        | 1          | false    | Activo |
-| 28   | Entity          | N     |        | 1          | false    | Activo |
-| 29   | Property        | Y     |        | 1          | false    | Activo |
-| 30   | Catalog         | G     |        | 1          | false    | Activo |
-| 31   | Integrations    | I     |        | 1          | false    | Activo |
-| 32   | Synchronyzation | Z     |        | 1          | false    | Activo |
+| 8   | Extract         | E     |        | 1          | false    | Activo |
+| 9   | Transform       | T     |        | 1          | false    | Activo |
+| 10   | Load            | L     |        | 1          | false    | Activo |
+| 11   | Server          | S     |        | 1          | false    | Activo |
+| 12   | Adapter         | A     |        | 1          | false    | Activo |
+| 13   | Repository      | R     |        | 1          | false    | Activo |
+| 14   | Connection      | C     |        | 1          | false    | Activo |
+| 15   | Process         | p     |        | 1          | false    | Activo |
+| 16   | Entity          | N     |        | 1          | false    | Activo |
+| 17   | Property        | Y     |        | 1          | false    | Activo |
+| 18   | Catalog         | G     |        | 1          | false    | Activo |
+| 19   | Integrations    | I     |        | 1          | false    | Activo |
+| 20   | Synchronyzation | Z     |        | 1          | false    | Activo |
 
 **2. Tipo servidor:** Lista de servidores que se utilizará la pantalla de creación y edición de servidores.
 
