@@ -104,12 +104,14 @@ Los catálogos hijos ayudan a organizar la información de manera jerárquica al
 
 **5. Tipo proceso**: Este catálogo describe los diferentes tipos de procesos ETLP que se pueden gestionar en la aplicación .
 
-| code | nombre         | value     | detail | fatherCode | isFather | status   |
-| ---- | -------------- | --------- | ------ | ---------- | -------- | -------- |
-| 27   | Extracción     | extract   |        | 5          | false    | Activo   |
-| 28   | Transformación | transform |        | 5          | false    | Activo   |
-| 29   | Carga          | load      |        | 5          | false    | Activo   |
-| 30   | Publicación    | public    |        | 5          | false    | Inactivo |
+| code | nombre         | value        | detail | fatherCode | isFather | status   |
+| ---- | -------------- | ------------ | ------ | ---------- | -------- | -------- |
+| 27   | Extracción     | EXTRACTS     |        | 5          | false    | Activo   |
+| 28   | Transformación | TRANSFORMS   |        | 5          | false    | Activo   |
+| 29   | Carga          | LOADS        |        | 5          | false    | Activo   |
+| 30   | Publicación    | PUBLICATIONS |        | 5          | false    | Inactivo |
+
+> ⚠ **Importante:** El campo `value` de los registros asociados a los tipos de procesos debe estar escrito en plural y con mayúscula, ya que esta convención permite estructurar correctamente el objeto JSON que se enviará al integrador Init.
 
 **6. Tipo dato**: Este catálogo contiene los tipos de datos que se pueden manejar en la aplicación. Facilita la definición y gestión de las estructuras de datos.
 
