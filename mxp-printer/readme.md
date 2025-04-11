@@ -1,8 +1,8 @@
-# MAXPOINT INIT
+# MAXPOINT PRINTER
 
 ## 1. Introducción
 
-El presente documento tiene como objetivo especificar la documentación generada durante el desarrollo del proyecto MXP INIT
+El presente documento tiene como objetivo especificar la documentación generada durante el desarrollo del proyecto MXP PRINTER
 
 ## 2. Contenido
 
