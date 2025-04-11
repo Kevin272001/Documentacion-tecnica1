@@ -8,8 +8,8 @@ El presente documento tiene como objetivo especificar la documentación generada
 
 ### 1. Inicio
 
-- [Requerimientos](inception/requiriments.md)
-- 
+- [clave de acceso](/clave_de_acceso/requiriments.md)
+- [secuenciales](/secuenciales/requiriments.md)
 
 ### 2. Elaboración
 
