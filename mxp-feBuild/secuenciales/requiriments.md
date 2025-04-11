@@ -1,10 +1,12 @@
-# Generación de secuenciales para la Factura y Nota de crédito
+# MXP FACTURACIÓN ELECTRÓNICA - ELABORACIÓN
 
-## 1. Introducción
+## Generación de secuenciales para la Factura y Nota de crédito
+
+### Introducción
 
 Este documento describe el mecanismo para la generación de números de comprobante para facturas y notas de crédito. El objetivo principal es garantizar que cada comprobante generado sea único por tipo de documento y punto de emisión, cumpliendo con las normativas del SRI.
 
-## Número de comprobante
+### Número de comprobante
 
 - El número de comprobante debe ser generado para los documentos factura y nota de crédito.
 - Debe mantener su propia secuencia numérica independiente por tipo de documento y tipo de documento.

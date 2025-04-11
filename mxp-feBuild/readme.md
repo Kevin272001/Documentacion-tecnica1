@@ -8,8 +8,9 @@ El presente documento tiene como objetivo especificar la documentación generada
 
 ### 1. Inicio
 
-- [clave de acceso](/clave_de_acceso/requiriments.md)
-- [secuenciales](/secuenciales/requiriments.md)
+- [Catálogo ](/mxp-feBuild//catalog/readme.md)
+- [Clave de acceso](/mxp-feBuild/clave_de_acceso/requiriments.md)
+- [Secuenciales](/mxp-feBuild/secuenciales/requiriments.md)
 
 ### 2. Elaboración
 
