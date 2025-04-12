@@ -9,7 +9,7 @@ El objetivo principal es generar la clave de acceso para facturas y notas de cr�
 ## Requisitos funcionales
 
 1. La clave de acceso debe ser generada cuando la trasancción corresponde al país Ecuador.
-1. Se debe generar una clave de acceso para los documentos de tipo [factura y nota de crédito](/mxp-feBuild//catalog/readme.md) .
+1. Se debe generar una clave de acceso para los documentos de tipo [factura y nota de crédito](/mxp-feBuild/catalog/readme.md) .
 1. Debe estar formada por 49 caracteres numéricos sin espacios como lo establece el SRI.
 1. La clave de acceso debe estar estructurado con los siguientes campos
 
