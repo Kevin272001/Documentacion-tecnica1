@@ -1,6 +1,7 @@
-## CONSUMO DE LOS EDPOINTS
 
-Para poder realizar el consumo de los endpoint, en init necesitara un token el cuál tendrá que generarlo con el siguiente proceso.
+# MAXPOINT AUTENTICACIÓN
+
+## Consumo de los endpoints
 
 Primero tendrá que registrarse con el siguiente comando, el cuál se lo muestra a continuación:
 
