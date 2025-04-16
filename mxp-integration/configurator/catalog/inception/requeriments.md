@@ -101,6 +101,8 @@ Los catálogos hijos ayudan a organizar la información de manera jerárquica al
 | ---- | -------------------- | ------------- | ------ | ---------- | -------- | ------ |
 | 25   | Usuario y contraseña | password_user |        | 4          | false    | Activo |
 | 26   | Dos factores (1FA)   | two_factors   |        | 4          | false    | Activo |
+| 52   | OAuth                | OAuth         |        | 4          | false    | Activo |
+| 53   | Sin autenticación    | without_auth  |        | 4          | false    | Activo |
 
 **5. Tipo proceso**: Este catálogo describe los diferentes tipos de procesos ETLP que se pueden gestionar en la aplicación .
 
