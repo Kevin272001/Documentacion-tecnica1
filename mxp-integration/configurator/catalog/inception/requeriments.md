@@ -39,21 +39,22 @@ Los registros padre facilitan el filtrado en catálogos recursivos al permitir l
 
 Los catálogos padres son los siguientes:
 
-| code | nombre                     | value               | detail | fatherCode | isFather | status |
-| ---- | -------------------------- | ------------------- | ------ | ---------- | -------- | ------ |
-| 1    | Prefijo                    | prefix              |        | null       | true     | Activo |
-| 2    | Tipo servidor              | server_type         |        | null       | true     | Activo |
-| 3    | Tipo adaptador             | adapter_type        |        | null       | true     | Activo |
-| 4    | Tipo autenticación         | authentication type |        | null       | true     | Activo |
-| 5    | Tipo proceso               | process_type        |        | null       | true     | Activo |
-| 6    | Tipo de dato               | data_type           |        | null       | true     | Activo |
-| 7    | Tipo operador              | operator_type       |        | null       | true     | Activo |
-| 47   | País                       | country             |        | null       | true     | Activo |
-| 50   | Métodos de consumo         | methods             |        | null       | true     | Activo |
-| 51   | Franquicias                | franchises          |        | null       | true     | Activo |
-| 94   | Lista de Integradores      | list_integrator     |        | null       | true     | Activo |
-| 100  | Listas de transformaciones | list_transform      |        | null       | true     | Activo |
-| 140  | Variables globales         | var_global          |        | null       | true     | Activo |
+| code | nombre                     | value                      | detail | fatherCode | isFather | status |
+| ---- | -------------------------- | -------------------------- | ------ | ---------- | -------- | ------ |
+| 1    | Prefijo                    | prefix                     |        | null       | true     | Activo |
+| 2    | Tipo servidor              | server_type                |        | null       | true     | Activo |
+| 3    | Tipo adaptador             | adapter_type               |        | null       | true     | Activo |
+| 4    | Tipo autenticación         | authentication type        |        | null       | true     | Activo |
+| 5    | Tipo proceso               | process_type               |        | null       | true     | Activo |
+| 6    | Tipo de dato               | data_type                  |        | null       | true     | Activo |
+| 7    | Tipo operador              | operator_type              |        | null       | true     | Activo |
+| 47   | País                       | country                    |        | null       | true     | Activo |
+| 50   | Métodos de consumo         | methods                    |        | null       | true     | Activo |
+| 51   | Franquicias                | franchises                 |        | null       | true     | Activo |
+| 94   | Lista de Integradores      | list_integrator            |        | null       | true     | Activo |
+| 100  | Listas de transformaciones | list_transform             |        | null       | true     | Activo |
+| 140  | Variables globales         | var_global                 |        | null       | true     | Activo |
+| 303  | Estados para logs          | Status_Logs_Synchronizator |        | null       | true     | Activo |
 
 > ⚠ **Importante:** El campo `code` de los catálogos padres no debe ser modificado, ya que esto afectaría la carga de los campos seleccionables en la interfaz de usuario del configurador.
 
@@ -280,6 +281,14 @@ Los catálogos hijos ayudan a organizar la información de manera jerárquica al
 | ---- | -------------- | -------------- | ------ | ---------- | -------- | ------ |
 | 164  | restaurantCode | restaurantCode |        | 158        | false    | Activo |
 | 163  | restaurantName | restaurantName |        | 158        | false    | Activo |
+
+**14 Estados para los log del sincronizador:** Estados que se utilizan para registrar los estados en los logs del sincronizador automático.
+
+| code | nombre      | value | detail | fatherCode | isFather | status |
+| ---- | ----------- | ----- | ------ | ---------- | -------- | ------ |
+| 304  | Error       | 0     |        | 303        | false    | Activo |
+| 305  | Información | 1     |        | 303        | false    | Activo |
+| 306  | Exitoso     | 2     |        | 303        | false    | Activo |
 
 ## 3. Riesgos
 
