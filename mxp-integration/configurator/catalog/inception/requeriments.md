@@ -290,6 +290,31 @@ Los catálogos hijos ayudan a organizar la información de manera jerárquica al
 | 305  | Información | 1     |        | 303        | false    | Activo |
 | 306  | Exitoso     | 2     |        | 303        | false    | Activo |
 
+**15 Lista transformaciones Printer:** Listado de transformaciones del integrador impresión de documentos (Printer).
+
+| code | nombre                                                               | value | detail | fatherCode | isFather | status |
+| ---- | -------------------------------------------------------------------- | ----- | ------ | ---------- | -------- | ------ |
+| 201  | Transformación de Factura                                            | T042  |        | 200        | false    | Activo |
+| 202  | Transformación de Orden Pedido                                       | T043  |        | 200        | false    | Activo |
+| 203  | Transformación de Nota De Crédito                                    | T044  |        | 200        | false    | Activo |
+| 204  | Transformación de Promociones                                        | T045  |        | 200        | false    | Activo |
+| 205  | Transformación de Cupón                                              | T046  |        | 200        | false    | Activo |
+| 206  | Transformación de Desasignado Cajero                                 | T047  |        | 200        | false    | Activo |
+| 207  | Transformación de Arqueo                                             | T048  |        | 200        | false    | Activo |
+| 208  | Transformación de Caja Chica                                         | T049  |        | 200        | false    | Activo |
+| 209  | Transformación de Corte xx                                           | T050  |        | 200        | false    | Activo |
+| 210  | Transformación de Desasignado Cajero Denominaciones                  | T051  |        | 200        | false    | Activo |
+| 211  | Transformación de Fin de Día                                         | T052  |        | 200        | false    | Activo |
+| 212  | Transformación de Retiro Fondo Asignado                              | T053  |        | 200        | false    | Activo |
+| 213  | Transformación de Voucher No Aprobado                                | T054  |        | 200        | false    | Activo |
+| 214  | Transformación de Faltante CxC                                       | T055  |        | 200        | false    | Activo |
+| 215  | Transformación de Retiro Efectivo                                    | T056  |        | 200        | false    | Activo |
+| 216  | Transformación de Retiros Formaspago                                 | T057  |        | 200        | false    | Activo |
+| 217  | Transformación de Voucher Aprobado (Cliente Y Comercio)              | T058  |        | 200        | false    | Activo |
+| 218  | Transformación de Voucher Anulación (Cliente Y Comercio)             | T059  |        | 200        | false    | Activo |
+| 219  | Transformación de Voucher Cancelado No Aprobado (Cliente Y Comercio) | T060  |        | 200        | false    | Activo |
+| 220  | Transformación de Test de Impresión                                  | T061  |        | 200        | false    | Activo |
+
 ## 3. Riesgos
 
 - Si no se han creado el registro de prefijo y el registro de catálogo como hijo del prefijo, no será posible agregar nuevos registros a la colección de catálogos.
