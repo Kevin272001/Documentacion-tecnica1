@@ -11,60 +11,69 @@ Los procesos ejecutados por Maxpoint Init siguen el enfoque ETL (Extracción, Tr
 ### 1. Fachada
 
 Las fachadas en maxpoint init son:
-| Codigo | Nombre |
+| Código | Nombre |
 | ------ | ----------------------------------------- |
 | F100 | Interface que recibe extracción, transaformación y carga |
 
 ### 2. Extracción
 
 Los procesos de _Extracción_ en maxpoint init son:
-| Codigo | Nombre |
-| ------ | ----------------------------------------- |
+| Código | Nombre |
+| ------ | ---------|
 | E001 | Extracción de productos |
 
 ### 3. Transformación
 
 Los procesos de _Transformación_ en maxpoint init son:
 
-| Codigo | Nombre                                    |
-| ------ | ----------------------------------------- |
-| T001   | Propagación de plus                       |
-| T002   | Propagación de menús                      |
-| T003   | Propagación de preguntas sugeridas        |
-| T004   | Propagación de upselling                  |
-| T005   | Propagación de restricciones              |
-| T006   | Homologación genérica de catálogos        |
-| T007   | Homologación de imágenes                  |
-| T008   | Combinación de franquicias                |
-| T009   | Colección de plus                         |
-| T010   | Catálogo usuario admin                    |
-| T011   | Catálogo de impuestos                     |
-| T012   | Catálogo de moneda                        |
-| T013   | Catálogo de país                          |
-| T014   | Catálogo tipo de plu                      |
-| T015   | Catálogo de provincias por país           |
-| T016   | Catálogo de ciudades por pais             |
-| T017   | Catálogo de cadenas                       |
-| T018   | Catálogo de cadenas por restaurante       |
-| T019   | Catálogo configuración de cadenas         |
-| T020   | Catálogo clasificación por cadena         |
-| T021   | Catálogo departamentos por cadena         |
-| T022   | Catálogo medios de integración por cadena |
-| T023   | Catálogo categoría de precios             |
-| T024   | Catálogo dispositivos de imagen plu       |
-| T025   | Catálogo estados de categoria de precios  |
-| T026   | Catálogo estados de plu                   |
-| T027   | Catálogo typo de pregunta                 |
-| T028   | Catálogo dispositivos de imagen menú      |
-| T029   | Catálogo estados de menú                  |
-| T030   | Catálogo estados de preguntas sugeridas   |
-| T031   | Catálogo categorías de menú               |
+| Código | Nombre                                                       |
+| ------ | ------------------------------------------------------------ |
+| T001   | Propagación de plus                                          |
+| T002   | Propagación de menús                                         |
+| T003   | Propagación de preguntas sugeridas                           |
+| T004   | Propagación de upselling                                     |
+| T005   | Propagación de restricciones                                 |
+| T006   | Filtros para la T010 hasta T031                              |
+| T007   | Filtros para la T032                                         |
+| T008   | Filtros para la T033 hasta T039                              |
+| T009   | Filtros para la T040                                         |
+| T010   | Catálogo usuario admin                                       |
+| T011   | Catálogo de impuestos                                        |
+| T012   | Catálogo de moneda                                           |
+| T013   | Catálogo de país                                             |
+| T014   | Catálogo tipo de plu                                         |
+| T015   | Catálogo de provincias por país                              |
+| T016   | Catálogo de ciudades por pais                                |
+| T017   | Catálogo de cadenas                                          |
+| T018   | Catálogo de cadenas por restaurante                          |
+| T019   | Catálogo configuración de cadenas                            |
+| T020   | Catálogo clasificación por cadena                            |
+| T021   | Catálogo departamentos por cadena                            |
+| T022   | Catálogo medios de integración por cadena                    |
+| T023   | Catálogo categoría de precios                                |
+| T024   | Catálogo dispositivos de imagen plu                          |
+| T025   | Catálogo estados de categoria de precios                     |
+| T026   | Catálogo estados de plu                                      |
+| T027   | Catálogo tipo de pregunta                                    |
+| T028   | Catálogo dispositivos de imagen menú                         |
+| T029   | Catálogo estados de menú                                     |
+| T030   | Catálogo estados de preguntas sugeridas                      |
+| T031   | Transacción categoría de menú                                |
+| T032   | Transaccion categoria de menu imagen                         |
+| T033   | Transformación de clasificación                              |
+| T034   | Transformación de mitad integración                          |
+| T035   | Transformar categoria imagen para cadena                     |
+| T036   | Transformación Upselling para cadena                         |
+| T037   | Transformacón de restricciones de categoria menu para cadena |
+| T038   | Transformación de restricciones menu para cadena             |
+| T039   | Transformación de restriccion Plus para cadena               |
+| T040   | Transformación de colección tipo Plu                         |
 
 ### 4. Transaccional
 
 Los procesos transaccionales en maxpoint init son:
 
-| Codigo | Nombre                                               |
+| Código | Nombre                                               |
 | ------ | ---------------------------------------------------- |
 | TX002  | Para recibir la respuesta de la propagación de menús |
 
@@ -72,6 +81,6 @@ Los procesos transaccionales en maxpoint init son:
 
 Los procesos de homologación en maxpoint init son:
 
-| Codigo | Nombre                              |
+| Código | Nombre                              |
 | ------ | ----------------------------------- |
 | H001   | Homologación para ids de mxp legacy |
