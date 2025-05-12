@@ -4,6 +4,8 @@
 
 Los procesos ejecutados por MAXPOINT Printer siguen el enfoque ETL (Extracción, Transformación y Carga), lo que garantiza que la información, proveniente de diversas fuentes, sea recopilada, estandarizada para su carga al servicio de impresion de los diferentes documentos
 
+---
+
 ## Procesos de mxpV2.api.printer
 
 ### 1. Fachada
@@ -13,6 +15,8 @@ Las fachadas en MAXPOINT Printer son:
 | ------ | ------------------------------------------------------------------- |
 | F003 | Interface que recibe extracción, transformación y carga |
 | F004 | Interface que recibe un transaccional, extracción, transformación y carga |
+
+---
 
 ### 3. Transformación
 
@@ -38,6 +42,8 @@ Los procesos de _Transformación_ en MAXPOINT Printer son los siguientes:
 | T058 | VOUCHER_APROBADO (Clientes y Comercio) |
 | T059 | VOUCHER_ANULACION (Clientes y Comercio) |
 | T060 | VOUCHER_CANCELADO_NO_APROBADO (Clientes y Comercio) |
+
+---
 
 ### 4. Transaccional
 
