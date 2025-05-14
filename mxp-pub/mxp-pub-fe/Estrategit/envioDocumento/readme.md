@@ -2,7 +2,7 @@
 
 ## Introducción
 
-Este documento describe la estructura y los campos del objeto JSON que se envía al proveedor Estrategit para la autorización de comprobantes electrónicos (facturas y notas de crédito) de KFC.
+Este documento describe la estructura y los campos del objeto JSON que se envía al proveedor Estrategit para la autorización de comprobantes electrónicos (facturas y notas de crédito)
 
 **Parámetros del Endpoint de Estrategit (Ingreso de Comprobante):**
 

@@ -2,7 +2,7 @@
 
 ## Introducción
 
-El presente documento tiene como objetivo principal listar los distintos catalogos utilizados en el proceso de publicación de ventas
+El presente documento tiene como objetivo principal listar los distintos catálogos utilizados en el proceso de publicación de ventas
 
 ## Formas de pago
 
