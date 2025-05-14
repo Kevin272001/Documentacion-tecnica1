@@ -13,7 +13,7 @@ A continuación se detallan los principales tipos de documentos electrónicos qu
 | 01     | Factura         |
 | 04     | Nota de Crédito |
 
-### Códigos de Impuestos
+## Códigos de Impuestos
 Se detalla a continuación los códigos de los impuestos vigentes en el SRI. 
 
 | Código | Impuesto                                                            |
