@@ -39,6 +39,18 @@ Se enlista a continuación los códigos de las tarifas de los impuestos vigentes
 | 8      | IVA diferenciado      |
 | 10     | 13%                   |
 
+### 4. Tipo de ididentificación
+
+Los tipos de identificación establecidos por el SRI son:
+
+| Código | Identificación              |
+| ------ | --------------------------- |
+| 04     | RUC                         |
+| 05     | Cédula                      |
+| 06     | Pasaporte                   |
+| 07     | Venta a Consumidor Final*  |
+| 08     | Identificación del exterior |
+
 ### 4. Formas de pago
 
 Las formas de pago se encuentran identificadas por un código específico asignado por el SRI, lo que permite su correcta identificación y registro en los comprobantes electrónicos. Es importante seleccionar el código adecuado según el método utilizado en cada transacción, ya que esto garantiza la validez fiscal del comprobante y el cumplimiento de la normativa vigente.
@@ -71,7 +83,8 @@ A continuación, se presenta una tabla con información detallada de cada empres
 | 7      | 1792071984001 | SHEMLON S.A.                             | Ecuador | PICHINCHA / QUITO / INAQUITO / COREA 126 Y AV. AMAZONAS | SHEMLON S.A.                                                      | 2449999  | ESPECIAL           | 214        | -                     | SI                             |
 
 ### 6. Cadenas
-Las cadenas representan agrupaciones de marcas comerciales que operan bajo una misma empresa. Cada cadena está identificada por un ID único  y se asocia a una empresa específica.
+
+Las cadenas representan agrupaciones de marcas comerciales que operan bajo una misma empresa. Cada cadena está identificada por un ID único y se asocia a una empresa específica.
 
 La siguiente tabla muestra el listado de cadenas registradas en MXP Legacy junto con su empresa asociada y el nombre comercial correspondiente.
 
