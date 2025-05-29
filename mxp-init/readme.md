@@ -8,5 +8,5 @@ El presente documento tiene como objetivo especificar la documentación generada
 
 - [Catálogos](catalog/country.md)
 - [Homologación](homologation/readme.md)
-- [Autenticación](authentication/readme.md)
+
 
