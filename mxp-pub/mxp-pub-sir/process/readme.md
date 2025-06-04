@@ -20,9 +20,13 @@ Las fachadas en mxpv2.integration.pub.sir son:
 
 Los procesos de _Transformación_ en mxpv2.integration.pub.sir son:
 
-| Código | Nombre                                               |
-| ------ | ---------------------------------------------------- |
-| T001   | Transformación para envío de data interface de venta |
+| Código | Nombre                                                 |
+| ------ | ------------------------------------------------------ |
+| T083   | Transformación para cierre de cajas                    |
+| T084   | Transformación para formas de pago                     |
+| T085   | Transformación para productos                          |
+| T086   | Transformación para ventas por hora                    |
+| T086   | Transformación para formas de pago por medios de venta |
 
 ---
 

@@ -55,6 +55,7 @@ Los catálogos padres son los siguientes:
 | 100  | Listas de transformaciones | list_transform             |        | null       | true     | Activo |
 | 140  | Variables globales         | var_global                 |        | null       | true     | Activo |
 | 303  | Estados para logs          | Status_Logs_Synchronizator |        | null       | true     | Activo |
+| 310  | Intervalo de ejecución     | interval                   |        | null       | true     | Activo |
 
 > ⚠ **Importante:** El campo `code` de los catálogos padres no debe ser modificado, ya que esto afectaría la carga de los campos seleccionables en la interfaz de usuario del configurador.
 
@@ -314,6 +315,18 @@ Los catálogos hijos ayudan a organizar la información de manera jerárquica al
 | 218  | Transformación de Voucher Anulación (Cliente Y Comercio)             | T059  |        | 200        | false    | Activo |
 | 219  | Transformación de Voucher Cancelado No Aprobado (Cliente Y Comercio) | T060  |        | 200        | false    | Activo |
 | 220  | Transformación de Test de Impresión                                  | T061  |        | 200        | false    | Activo |
+
+**15. Intervalo de ejecución** Lista el intervalo de tiempo para la ejecución una sincronización recurrente
+
+| code | nombre     | value | detail | fatherCode | isFather | status |
+| ---- | ---------- | ----- | ------ | ---------- | -------- | ------ |
+| 311  | 1 minuto   | 60    |        | 310        | false    | Activo |
+| 312  | 5 minutos  | 300   |        | 310        | false    | Activo |
+| 313  | 10 minutos | 600   |        | 310        | false    | Activo |
+| 314  | 15 minutos | 900   |        | 310        | false    | Activo |
+| 315  | 20 minutos | 1200  |        | 310        | false    | Activo |
+| 316  | 30 minutos | 1800  |        | 310        | false    | Activo |
+| 317  | 60 minutos | 3600  |        | 310        | false    | Activo |
 
 ## 3. Riesgos
 
