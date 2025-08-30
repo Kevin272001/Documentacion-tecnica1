@@ -20,6 +20,7 @@ Las fachadas en mxpv2.integration.pub.fe son:
 
 Los procesos de _Transformación_ en mxpv2.integration.pub.fe son:
 
-| Código | Nombre                                     |
+| Código | Nombre                                     | 
 | ------ | ------------------------------------------ |
-| T081   | Transaformación para la autorización de fe |
+| T081   | Transaformación para envío de documentos   |
+| T082   | Transformación para consulta de documentos |

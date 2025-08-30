@@ -47,8 +47,15 @@ Los procesos de _Transformación_ en MAXPOINT Printer son los siguientes:
 
 ### 4. Transaccional
 
-Los procesos transaccionales MAXPOINT Printer son:
-| Código | Nombre |
-| ------ | ------------------------------------- |
-| TX004 | Para recibir el json de venta |
-| TX005 | - |
+Los procesos transaccionales encapsulan la lógica de negocio para el procesamiento de transacciones, gestionando el flujo de datos desde la recepción de la solicitud hasta la interacción con servicios externos y la respuesta final, todo ello de manera desacoplada y testeable.
+Los procesos transaccionales de MXP Printer son:
+
+| Código | Documentos                                                                              | Descripción                                               |
+| ------ | --------------------------------------------------------------------------------------- | --------------------------------------------------------- |
+| TX004  | Factura, Nota de credito, Orden pedido                                                  | Documentos generados luego de generar una orden de pedido |
+| TX005  | VOUCHER_APROBADO, VOUCHER_NO_APROBADO, VOUCHER_CANCELADO_NO_APROBADO, VOUCHER_ANULACION | Documentos de pago con tarjeta                            |
+| TX007  | RETIRO_EFECTIVO, DESASIGNADO_CAJERO_DEN                                                 | Documentos administrativos generados al finalizar turno.  |
+| TX008  | RETIROS_FORMASPAGO                                                                      | Documentos administrativos generados al finalizar turno.  |
+| TX009  | RETIRO_FONDO_ASIGNADO                                                                   | Documentos administrativos generados al finalizar turno.  |
+| TX010  | CAJA_CHICA, FALTANTE_CXC                                                                | Documentos administrativos generados al finalizar el día. |
+| TX011  | FIN_DE_DIA, DESASIGNAR_CAJERO, REPORTE_X, ARQUEO_CAJA                                   | Documentos administrativos generados al finalizar el día. |

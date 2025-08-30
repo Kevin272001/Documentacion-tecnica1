@@ -17,3 +17,4 @@ El presente documento tiene como objetivo especificar la documentación generada
 ### 3. Construcción
 
 ### 4. Transición
+
